@@ -1,9 +1,9 @@
 # Help me put together a technology-transfer proposal pack
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-tech-transfer-proposal/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me put together a technology-transfer proposal pack"></a><br>
-<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
-> **Prepares the technology-transfer proposal pack for a CDMO business development scientist answering a client's request for proposal or quotation.**
+> **Prepares the technology-transfer proposal pack for a CDMO business development scientist answering a client's request for proposal.**
 
 <table>
 <tr><td><b>Who it is for</b></td><td>CDMO business development scientist</td></tr>
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-tech-transfer-proposal.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-tech-transfer-proposal/prepare-tech-transfer-proposal.zip) | The packaged skill: `prepare-tech-transfer-proposal/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-tech-transfer-proposal.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-tech-transfer-proposal/prepare-tech-transfer-proposal.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-tech-transfer-proposal/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-tech-transfer-proposal/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-tech-transfer-proposal/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -45,25 +45,36 @@ Type this in Cowork after adding the skill:
 Help me put together a technology-transfer proposal pack
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare the proposal pack for this client request"
 - "Check this request against our process, capacity and evidence"
-- "Which requirements in this request can we not meet?"
-- "Draft the clarification questions for this technology transfer request"
+- "Which requirements in this request can we not meet"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me put together a technology-transfer proposal pack with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-tech-transfer-proposal skill: Help me put together a technology-transfer proposal pack
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-tech-transfer-proposal.md | This guide. |
-| prepare-tech-transfer-proposal.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the sources, writing the proposal and the rules the scripts apply). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-tech-transfer-proposal.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the sources, writing the proposal and the rules the scripts apply). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-tech-transfer-proposal - sample files.zip | 11 made-up sources for Contoso Biomanufacturing answering Trey Research's request for the TR-204 antibody, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-tech-transfer-proposal - test output.zip | What the skill produced from the sample files: the risk and omission checklist, the proposal pack draft, the "What Cowork did" web page and the result card. |
-| prepare-tech-transfer-proposal - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-tech-transfer-proposal - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -77,8 +88,8 @@ To go straight to the sample files without the question, add "with the sample fi
    approved content" and "Routes the gaps". Scripts reconcile the revisions, recompute the quantity from the titre and
    the step yields, plan the suite slots, check the evidence, the content and the pricing rules, and rank the
    findings. Cowork writes only the words: the proposal draft from approved content, the questions and the drafts.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The questions for the client and the requests to specialists stay as drafts.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The questions for the client and the requests to specialists stay as drafts.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the request letter, the requirements and molecule data, the process, capacity

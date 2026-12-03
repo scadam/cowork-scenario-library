@@ -1,15 +1,15 @@
-# Help me review a supplier cost increase and my category
+# Help me review a supplier cost increase against our contract and category margins
 
-<p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/review-supplier-cost-increase/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me review a supplier cost increase and my category"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/review-supplier-cost-increase/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me review a supplier cost increase against our contract and category margins"></a><br>
+<sub>Click the picture to play the 1:39 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
-> **Reviews a supplier's cost increase request for a category manager and buyer.**
+> **Reviews a supplier's cost increase request for a retail category manager and buyer.**
 
 <table>
 <tr><td><b>Who it is for</b></td><td>Category manager and buyer</td></tr>
 <tr><td><b>Industry</b></td><td>🛍️ Retail, consumer and hospitality</td></tr>
 <tr><td><b>Function</b></td><td>📦 Merchandising and buying</td></tr>
-<tr><td><b>Say this in Cowork</b></td><td><code>Help me review a supplier cost increase and my category</code></td></tr>
+<tr><td><b>Say this in Cowork</b></td><td><code>Help me review a supplier cost increase against our contract and category margins</code></td></tr>
 <tr><td><b>Four tasks</b></td><td>Reads the history → Builds the evidence pack → Tests each claim → Drafts the reply</td></tr>
 <tr><td><b>What you get</b></td><td>📊 Cost increase check · 📝 Cost increase check and negotiation brief · 🌐 What Cowork did</td></tr>
 </table>
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`review-supplier-cost-increase.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/review-supplier-cost-increase/review-supplier-cost-increase.zip) | The packaged skill: `review-supplier-cost-increase/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`review-supplier-cost-increase.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/review-supplier-cost-increase/review-supplier-cost-increase.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/review-supplier-cost-increase/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/review-supplier-cost-increase/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/review-supplier-cost-increase/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -42,32 +42,43 @@ Industry: Retail, consumer and hospitality. Role: Category manager and buyer. Fu
 Type this in Cowork after adding the skill:
 
 ```
-Help me review a supplier cost increase and my category
+Help me review a supplier cost increase against our contract and category margins
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
-- "Check this supplier cost increase against the indices and our deal terms"
+- "Review a supplier cost increase and my category"
 - "How much of this cost increase does the contract support"
 - "Prepare a negotiation brief for a supplier cost increase"
-- "Draft a reply to the supplier's price increase letter"
 
 To go straight to the sample files without the question, add "with the sample files", for example
-"Help me review a supplier cost increase and my category with the sample files".
+"Help me review a supplier cost increase against our contract and category margins with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the review-supplier-cost-increase skill: Help me review a supplier cost increase against our contract and category margins
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - review-supplier-cost-increase.md | This guide. |
-| review-supplier-cost-increase.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| review-supplier-cost-increase.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | review-supplier-cost-increase - sample files.zip | 13 made-up sources for a Fourth Coffee price increase request to Contoso Fresh Markets in November 2026, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | review-supplier-cost-increase - test output.zip | What the skill produced from the sample files: the cost increase check workbook, the cost increase check and negotiation brief, the "What Cowork did" web page and the result card. |
-| review-supplier-cost-increase - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| review-supplier-cost-increase - demo.html | A 100-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
-1. The user asks "Help me review a supplier cost increase and my category".
+1. The user asks "Help me review a supplier cost increase against our contract and category margins".
 2. Cowork shows a welcome card: what it will do (the four steps on the scenario page), what the user gets back, that
    the user stays in charge and the Chief merchandising officer decides, and that everything stays in their
    Microsoft 365 tenant.
@@ -77,7 +88,7 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It works through four tasks named as on the scenario page: "Reads the history", "Builds the evidence pack", "Tests
    each claim" and "Drafts the reply".
 5. It saves three files and shows a result card: the amount asked, the amount the clause supports, the amount
-   challenged with evidence, the items for review, what the checks found and which file to open first.
+   challenged with evidence, the items for review, every check with its result and which file to open first.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the supplier's letter, the supply agreement extract, the commodity indices and

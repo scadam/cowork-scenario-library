@@ -1,7 +1,7 @@
 # Help me prepare my quarterly business review pack
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/quarterly-business-review-pack/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me prepare my quarterly business review pack"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:39 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the quarterly business review (QBR) pack for one key retail account.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`quarterly-business-review-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/quarterly-business-review-pack/quarterly-business-review-pack.zip) | The packaged skill: `quarterly-business-review-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`quarterly-business-review-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/quarterly-business-review-pack/quarterly-business-review-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/quarterly-business-review-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/quarterly-business-review-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/quarterly-business-review-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,36 @@ Type this in Cowork after adding the skill:
 Help me prepare my quarterly business review pack
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare the quarterly business review pack for this key retail account"
-- "Reconcile the retailer's sell-out with our sell-in and build the review pack"
-- "Update last quarter's review deck and check every open commitment"
-- "Which growth actions should we propose at the QBR?"
+- "Reconcile the retailer's sell-out with our sell-in"
+- "Which growth actions should we propose at the QBR"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me prepare my quarterly business review pack with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the quarterly-business-review-pack skill: Help me prepare my quarterly business review pack
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - quarterly-business-review-pack.md | This guide. |
-| quarterly-business-review-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| quarterly-business-review-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | quarterly-business-review-pack - sample files.zip | 12 made-up sources for the fiscal Q3 2026 business review between Contoso Manufacturing and its retailer Northwind Traders, plus a guide. Your own files are never touched. |
 | quarterly-business-review-pack - test output.zip | What the skill produced from the sample files: the reconciliation workbook, the QBR deck draft, the "What Cowork did" web page and the result card. |
-| quarterly-business-review-pack - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| quarterly-business-review-pack - demo.html | A 100-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -74,9 +85,9 @@ To go straight to the sample files without the question, add "with the sample fi
    it uses anything.
 4. It reads the account, finds the context, drafts the brief and drafts the follow-ups, showing each step as a task.
    It asks only what the files do not settle (for example the review date or the approver), in one question card.
-5. It saves three files and shows a result card: the key figures, the items for review, what the checks found and
-   which file to open first. Every growth action stays "Proposed" until both sides confirm it in writing, and the five
-   drafted messages are never sent.
+5. It saves three files and shows a result card: the key figures, the items for review, every check with its result
+   and which file to open first. Every growth action stays "Proposed" until both sides confirm it in writing, and the
+   five drafted messages are never sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 sample files offered on the current scenario page (sell-in, plan and CRM history, retailer sell-out, stock and

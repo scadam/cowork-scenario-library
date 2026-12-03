@@ -1,7 +1,7 @@
 # Help me with my month-end chargebacks and close
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-month-end-chargebacks/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me with my month-end chargebacks and close"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the month-end chargebacks and close for a property and project accountant.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-month-end-chargebacks.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-month-end-chargebacks/prepare-month-end-chargebacks.zip) | The packaged skill: `prepare-month-end-chargebacks/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-month-end-chargebacks.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-month-end-chargebacks/prepare-month-end-chargebacks.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-month-end-chargebacks/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-month-end-chargebacks/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-month-end-chargebacks/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -45,25 +45,36 @@ Type this in Cowork after adding the skill:
 Help me with my month-end chargebacks and close
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Check this month's chargebacks before they are billed"
 - "Recalculate the levies and recharges from the lease rules"
 - "Draft the correcting journals and the close commentary"
-- "Draft the questions to the owners"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me with my month-end chargebacks and close with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-month-end-chargebacks skill: Help me with my month-end chargebacks and close
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-month-end-chargebacks.md | This guide. |
-| prepare-month-end-chargebacks.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-month-end-chargebacks.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-month-end-chargebacks - sample files.zip | 12 made-up sources for the October 2026 close of Contoso Properties, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-month-end-chargebacks - test output.zip | What the skill produced from the sample files: the chargeback journals draft workbook, the close commentary, the "What Cowork did" web page and the result card. |
-| prepare-month-end-chargebacks - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-month-end-chargebacks - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -80,8 +91,8 @@ To go straight to the sample files without the question, add "with the sample fi
    charge), rank the errors and the variances against the materiality rule, check each owner's note against the
    evidence and route each question to the owner, the backup when the owner is away, or the financial controller
    when no owner covers the account. Cowork writes only the words, and a check holds them to the evidence.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The correcting journals and the messages to owners are drafts. Nothing is posted or sent.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The correcting journals and the messages to owners are drafts. Nothing is posted or sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the close working file, the chargeback rules, the prior journals and the business

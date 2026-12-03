@@ -1,7 +1,7 @@
 # Help me catch profit risks early on my projects
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-profit-early-warning/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me catch profit risks early on my projects"></a><br>
-<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the monthly profit early-warning report for a project commercial manager.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-profit-early-warning.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-profit-early-warning/prepare-profit-early-warning.zip) | The packaged skill: `prepare-profit-early-warning/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-profit-early-warning.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-profit-early-warning/prepare-profit-early-warning.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-profit-early-warning/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-profit-early-warning/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-profit-early-warning/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -45,22 +45,33 @@ Type this in Cowork after adding the skill:
 Help me catch profit risks early on my projects
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare the monthly profit early-warning report"
-- "Which projects show increasing non-recoverable cost, and what is driving it?"
+- "Which projects show increasing non-recoverable cost?"
 - "Flag the notice deadlines on my projects"
-- "Draft recovery actions for each warning"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me catch profit risks early on my projects with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-profit-early-warning skill: Help me catch profit risks early on my projects
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-profit-early-warning.md | This guide. |
-| prepare-profit-early-warning.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-profit-early-warning.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-profit-early-warning - sample files.zip | 11 made-up sources for the September 2026 month-end of Contoso Construction, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-profit-early-warning - test output.zip | What the skill produced from the sample files: the early-warning workbook, the profit early-warning report, the "What Cowork did" web page and the result card. |
 | prepare-profit-early-warning - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
@@ -75,8 +86,8 @@ To go straight to the sample files without the question, add "with the sample fi
    it uses anything.
 4. It works through four tasks named as on the scenario page: "Freezes the inputs", "Reconciles changes", "Flags early
    warnings" and "Drafts the brief".
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (cost reports and signals, variations and recoverability, subcontract statements

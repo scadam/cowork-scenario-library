@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-month-close-variance-packet.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-month-close-variance-packet/prepare-month-close-variance-packet.zip) | The packaged skill: `prepare-month-close-variance-packet/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-month-close-variance-packet.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-month-close-variance-packet/prepare-month-close-variance-packet.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-month-close-variance-packet/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-month-close-variance-packet/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-month-close-variance-packet/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,22 +44,33 @@ Type this in Cowork after adding the skill:
 Help me build my month-close variance packet
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
-- "Which variances are material this month"
 - "Build the variance packet from the close workbook"
+- "Which MLR and medical cost variances are material this month"
 - "Check the variance commentary against the actuarial reserve memo"
-- "Draft the questions for the business owners"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me build my month-close variance packet with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-month-close-variance-packet skill: Help me build my month-close variance packet
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-month-close-variance-packet.md | This guide. |
-| prepare-month-close-variance-packet.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-month-close-variance-packet.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-month-close-variance-packet - sample files.zip | 11 made-up sources for the October 2026 close of Contoso Health Plan, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-month-close-variance-packet - test output.zip | What the skill produced from the sample files: the material items workbook, the variance packet, the "What Cowork did" web page and the result card. |
 | prepare-month-close-variance-packet - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
@@ -74,8 +85,9 @@ To go straight to the sample files without the question, add "with the sample fi
    it uses anything.
 4. It works through four tasks named as on the scenario page: "Ties out the inputs", "Ranks the variances", "Finds the
    drivers" and "Drafts commentary".
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The owner questions and the drafts are in the packet and the workbook, and nothing is sent.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The owner questions and the drafts are in the packet and the workbook, and nothing is
+   sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the
 four files the scenario page offers today (the close workbook, the close reference files, the actuarial reserve memo

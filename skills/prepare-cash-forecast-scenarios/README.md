@@ -1,6 +1,6 @@
-# Help me with my scenarios and cash forecast
+# Help me build my cash forecast with base, low and high price scenarios
 
-<p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-cash-forecast-scenarios/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me with my scenarios and cash forecast"></a><br>
+<p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-cash-forecast-scenarios/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me build my cash forecast with base, low and high price scenarios"></a><br>
 <sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the Treasury cash forecast view for an FP&A and treasury analyst.**
@@ -9,7 +9,7 @@
 <tr><td><b>Who it is for</b></td><td>FP&amp;A and treasury analyst</td></tr>
 <tr><td><b>Industry</b></td><td>⚡ Energy and utilities</td></tr>
 <tr><td><b>Function</b></td><td>🧮 Finance and treasury</td></tr>
-<tr><td><b>Say this in Cowork</b></td><td><code>Help me with my scenarios and cash forecast</code></td></tr>
+<tr><td><b>Say this in Cowork</b></td><td><code>Help me build my cash forecast with base, low and high price scenarios</code></td></tr>
 <tr><td><b>Four tasks</b></td><td>Reads the deal data → Builds each forecast view → Flags exceptions → Drafts commentary</td></tr>
 <tr><td><b>What you get</b></td><td>📝 Function forecast view with drivers · 📊 Exceptions and corrections list · 📝 Commentary for the treasurer · 🌐 What Cowork did</td></tr>
 </table>
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-cash-forecast-scenarios.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-cash-forecast-scenarios/prepare-cash-forecast-scenarios.zip) | The packaged skill: `prepare-cash-forecast-scenarios/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-cash-forecast-scenarios.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-cash-forecast-scenarios/prepare-cash-forecast-scenarios.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-cash-forecast-scenarios/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-cash-forecast-scenarios/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-cash-forecast-scenarios/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -41,32 +41,44 @@ Industry: Energy and utilities. Role: FP&A and treasury analyst. Function: Finan
 Type this in Cowork after adding the skill:
 
 ```
-Help me with my scenarios and cash forecast
+Help me build my cash forecast with base, low and high price scenarios
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
+- "Help me with my scenarios and cash forecast"
 - "Build this cycle's cash forecast under the price scenarios"
-- "Flag the deal lines to correct before the forecast is issued"
 - "Explain the cash forecast against the prior forecast"
-- "Prepare Treasury's view on the business case for the gate"
+- "Flag the deal lines to correct before the forecast is issued"
 
 To go straight to the sample files without the question, add "with the sample files", for example
-"Help me with my scenarios and cash forecast with the sample files".
+"Help me build my cash forecast with base, low and high price scenarios with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-cash-forecast-scenarios skill: Help me build my cash forecast with base, low and high price scenarios
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-cash-forecast-scenarios.md | This guide. |
-| prepare-cash-forecast-scenarios.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the sources, writing the commentary, the forecast method). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-cash-forecast-scenarios.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the sources, writing the commentary, the forecast method). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-cash-forecast-scenarios - sample files.zip | 14 made-up sources for the November 2026 cash forecast of Contoso Energy Group and a business case gate, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-cash-forecast-scenarios - test output.zip | What the skill produced from the sample files: the exceptions and corrections workbook, the forecast view with drivers, the "What Cowork did" web page and the result card. |
 | prepare-cash-forecast-scenarios - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
-1. The user asks "Help me with my scenarios and cash forecast".
+1. The user asks "Help me build my cash forecast with base, low and high price scenarios".
 2. Cowork shows a welcome card: what it will do (the four steps on the scenario page), what the user gets back, that
    the user stays in charge, and that everything stays in their Microsoft 365 tenant.
 3. If the request does not say where the information comes from, Cowork asks one question: use the sample files, use
@@ -74,8 +86,8 @@ To go straight to the sample files without the question, add "with the sample fi
    it uses anything.
 4. It works through four tasks named as on the scenario page: "Reads the deal data", "Builds each forecast view",
    "Flags exceptions" and "Drafts commentary".
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the deal and trade data, the actuals and prior forecast, the price scenarios and

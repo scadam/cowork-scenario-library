@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-decision-briefing-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-decision-briefing-pack/prepare-decision-briefing-pack.zip) | The packaged skill: `prepare-decision-briefing-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-decision-briefing-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-decision-briefing-pack/prepare-decision-briefing-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-decision-briefing-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-decision-briefing-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-decision-briefing-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -45,25 +45,36 @@ Type this in Cowork after adding the skill:
 Help me build a decision briefing pack
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare the briefing pack for the decision meeting"
 - "Draft the briefing note in the house template"
 - "Set out the decision options with sources"
-- "Which questions do departments still need to answer before the decision?"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me build a decision briefing pack with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-decision-briefing-pack skill: Help me build a decision briefing pack
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-decision-briefing-pack.md | This guide. |
-| prepare-decision-briefing-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-decision-briefing-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-decision-briefing-pack - sample files.zip | 11 made-up sources for the winter top-up decision of the Contoso Ministry of Transport, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-decision-briefing-pack - test output.zip | What the skill produced from the sample files: the briefing workbook, the briefing pack in the house template, the "What Cowork did" web page and the result card. |
-| prepare-decision-briefing-pack - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-decision-briefing-pack - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -75,8 +86,8 @@ To go straight to the sample files without the question, add "with the sample fi
    it uses anything.
 4. It works through four tasks named as on the scenario page: "Reads every source", "Reconciles and checks", "Drafts
    with sources" and "Lists open questions".
-5. It saves three files and shows a result card: the requested amount, the funds left, the options the Deputy
-   Minister can take on the day, the items for review, what the checks found and which file to open first.
+5. It saves three files and shows a result card: the requested amount, the funds left, the options the Deputy Minister
+   can take on the day, the items for review, every check with its result and which file to open first.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the
 four files the scenario page offers today (the forecast and actuals, the departmental submissions, the policy
@@ -166,6 +177,6 @@ November 2026. It is safe to use and share. Use your own files when you are read
   pack proposes while the Deputy Minister decides.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces `forecast-challenge-pack`, which the scenario page shows today, because that skill ranks forecast
+- This skill replaces `monthly-business-review-briefing`, which the scenario page shows today, because that skill ranks forecast
   exceptions for a CFO while this page's work is a ministerial decision pack in the house template, which uses the
   forecast only as evidence behind one department's request.

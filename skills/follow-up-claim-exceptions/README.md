@@ -1,7 +1,7 @@
 # Help me follow up on claims exceptions
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/follow-up-claim-exceptions/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me follow up on claims exceptions"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Works through the pended claims queue for a health insurance claims examiner, oldest claim first.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`follow-up-claim-exceptions.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/follow-up-claim-exceptions/follow-up-claim-exceptions.zip) | The packaged skill: `follow-up-claim-exceptions/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`follow-up-claim-exceptions.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/follow-up-claim-exceptions/follow-up-claim-exceptions.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/follow-up-claim-exceptions/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/follow-up-claim-exceptions/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/follow-up-claim-exceptions/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,36 @@ Type this in Cowork after adding the skill:
 Help me follow up on claims exceptions
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Work through today's pended claims queue"
-- "Which pended claims are past the payment period?"
-- "Find the records and authorizations behind the pended claims"
+- "Which pended claims are past the payment period"
 - "Draft the provider replies for the pended claims"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me follow up on claims exceptions with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the follow-up-claim-exceptions skill: Help me follow up on claims exceptions
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - follow-up-claim-exceptions.md | This guide. |
-| follow-up-claim-exceptions.zip | The skill: SKILL.md, the scripts that do every date, match and check and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| follow-up-claim-exceptions.zip | The skill: SKILL.md, the scripts that do every date, match and check and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | follow-up-claim-exceptions - sample files.zip | 12 made-up sources for the pended claims queue of Contoso Health Insurance on Friday 20 November 2026, plus a guide. They include the three files the scenario page offers today, under the same names. Your own files are never touched. |
 | follow-up-claim-exceptions - test output.zip | What the skill produced from the sample files: the exceptions report workbook, the case summaries and next actions, the "What Cowork did" web page and the result card. |
-| follow-up-claim-exceptions - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| follow-up-claim-exceptions - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -75,8 +86,8 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It reads the case, finds the documents, applies the policy and drafts the reply, showing each step as a task. It
    asks at most one more question card, and only for what the files do not settle (the queue date, a missing claims
    manual, or the names of the team lead and the head of claims operations).
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. Every letter and note is a draft, and nothing is sent.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. Every letter and note is a draft, and nothing is sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the three
 files the scenario page offers today (the pended claims queue, the claims manual extract and the provider

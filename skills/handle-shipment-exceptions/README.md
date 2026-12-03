@@ -1,7 +1,7 @@
 # Help me work through my shipment exception inbox
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/handle-shipment-exceptions/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me work through my shipment exception inbox"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Works through a freight forwarder's shared shipment exception inbox for a customer operations representative.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`handle-shipment-exceptions.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/handle-shipment-exceptions/handle-shipment-exceptions.zip) | The packaged skill: `handle-shipment-exceptions/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`handle-shipment-exceptions.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/handle-shipment-exceptions/handle-shipment-exceptions.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/handle-shipment-exceptions/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/handle-shipment-exceptions/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/handle-shipment-exceptions/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -45,25 +45,36 @@ Type this in Cowork after adding the skill:
 Help me work through my shipment exception inbox
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Which shipment exceptions are past the service level"
 - "Draft the replies for today's shipment exceptions"
 - "Build the escalation list for the exception inbox"
-- "Check the shipment exceptions against our procedures"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me work through my shipment exception inbox with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the handle-shipment-exceptions skill: Help me work through my shipment exception inbox
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - handle-shipment-exceptions.md | This guide. |
-| handle-shipment-exceptions.zip | The skill: SKILL.md, the scripts that do every clock, match, check and file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| handle-shipment-exceptions.zip | The skill: SKILL.md, the scripts that do every clock, match, check and file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | handle-shipment-exceptions - sample files.zip | 12 made-up sources for the shared shipment exception inbox of Contoso Logistics at 09:00 on Monday 23 November 2026, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | handle-shipment-exceptions - test output.zip | What the skill produced from the sample files: the escalation list workbook, the exception summary and next action, the "What Cowork did" web page and the result card. |
-| handle-shipment-exceptions - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| handle-shipment-exceptions - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -77,9 +88,9 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It works through four tasks named as on the scenario page: "Reads the case", "Finds the documents", "Applies the
    policy" and "Drafts the reply". It asks only what the files do not settle: the time to count the service levels to,
    the business hours and who decides escalations.
-5. It saves three files and shows a result card: the key figures, the items for review, what the checks found and
-   which file to open first. A reply for each customer, the requests to the carrier and the broker and the escalation
-   note are drafts in the document and the workbook. Nothing is sent.
+5. It saves three files and shows a result card: the key figures, the items for review, every check with its result
+   and which file to open first. A reply for each customer, the requests to the carrier and the broker and the
+   escalation note are drafts in the document and the workbook. Nothing is sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the customer and carrier mail, the tracking, bookings and case log, the customs
@@ -168,6 +179,6 @@ Monday 23 November 2026. It is safe to use and share. Use your own files when yo
   pack stays a draft until the Head of customer operations approves it. The claims desk decides compensation.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces `escalation-fact-pack` on this scenario page, because that skill builds the fact pack for one
+- This skill replaces `complex-case-and-escalation-handling` on this scenario page, because that skill builds the fact pack for one
   luxury client service case, while this work is a freight forwarder's whole shipment exception inbox, with
   service-level clocks, customs and carrier status and a reply for every customer.

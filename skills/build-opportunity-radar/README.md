@@ -1,7 +1,7 @@
 # Help me build my pipeline opportunity radar
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/build-opportunity-radar/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me build my pipeline opportunity radar"></a><br>
-<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Builds the monthly pipeline opportunity radar for the business development team of a contract research organisation.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`build-opportunity-radar.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-opportunity-radar/build-opportunity-radar.zip) | The packaged skill: `build-opportunity-radar/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`build-opportunity-radar.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-opportunity-radar/build-opportunity-radar.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-opportunity-radar/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-opportunity-radar/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/build-opportunity-radar/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -45,22 +45,33 @@ Type this in Cowork after adding the skill:
 Help me build my pipeline opportunity radar
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Refresh the opportunity radar with this month's trial data"
 - "Match the trial registry to our CRM accounts"
-- "Which sponsors should we contact first this month?"
-- "Draft the CRM updates from the radar"
+- "Which sponsors should we contact first this month"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me build my pipeline opportunity radar with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the build-opportunity-radar skill: Help me build my pipeline opportunity radar
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - build-opportunity-radar.md | This guide. |
-| build-opportunity-radar.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| build-opportunity-radar.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | build-opportunity-radar - sample files.zip | 10 made-up sources for the November 2026 radar of Contoso Clinical Research, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | build-opportunity-radar - test output.zip | What the skill produced from the sample files: the opportunity radar workbook, the CRM update drafts and outreach priorities, the "What Cowork did" web page and the result card. |
 | build-opportunity-radar - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
@@ -77,8 +88,8 @@ To go straight to the sample files without the question, add "with the sample fi
    opportunities" and "Drafts CRM updates". Scripts sweep the registry, match sponsors to CRM records, score every
    trial with the approved method and check the CRM. Cowork writes the explanations and the message drafts, and a
    check holds every figure and citation to the evidence.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the trial registry extract, the CRM export, the news digest and the October
@@ -170,6 +181,6 @@ It is safe to use and share. Use your own files when you are ready.
   qualify them.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces the app's current skill `offering-investment-pack`, because that skill reviews an IT services
+- This skill replaces the app's current skill `offering-and-pipeline-alignment`, because that skill reviews an IT services
   practice's offerings against platform changes rather than building a contract research organisation's radar from a
   public trial registry and the CRM.

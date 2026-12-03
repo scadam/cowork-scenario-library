@@ -3,7 +3,7 @@
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/decision-commitment-register/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me track CEO commitments and our operating rhythm"></a><br>
 <sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
-> **Keeps the Group CEO's register of decisions and commitments up to date for a chief of staff, and drafts the weekly commitments brief.**
+> **Keeps the register of the Group CEO's decisions and commitments for a chief of staff.**
 
 <table>
 <tr><td><b>Who it is for</b></td><td>Chief of staff</td></tr>
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`decision-commitment-register.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/decision-commitment-register/decision-commitment-register.zip) | The packaged skill: `decision-commitment-register/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`decision-commitment-register.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/decision-commitment-register/decision-commitment-register.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/decision-commitment-register/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/decision-commitment-register/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/decision-commitment-register/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,23 +44,34 @@ Type this in Cowork after adding the skill:
 Help me track CEO commitments and our operating rhythm
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Update the CEO register"
 - "Check the commitments against the minutes"
-- "What did the Group CEO commit to and is it done"
 - "Which CEO commitments are overdue"
 - "Prepare the weekly commitments brief"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me track CEO commitments and our operating rhythm with the sample files".
 
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the decision-commitment-register skill: Help me track CEO commitments and our operating rhythm
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
+
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - decision-commitment-register.md | This guide. |
-| decision-commitment-register.zip | The skill: SKILL.md, the scripts that apply the register rules, compute every date and check and build every file, the welcome card and three reference notes (finding the sources, writing the brief, the register rules). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| decision-commitment-register.zip | The skill: SKILL.md, the scripts that apply the register rules, compute every date and check and build every file, the welcome card and three reference notes (finding the sources, writing the brief, the register rules). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | decision-commitment-register - sample files.zip | 13 made-up sources for Contoso Trading Group at the register cutoff of Friday 20 November 2026, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | decision-commitment-register - test output.zip | What the skill produced from the sample files: the proposed CEO register workbook, the weekly commitments brief, the "What Cowork did" web page and the result card. |
 | decision-commitment-register - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
@@ -76,9 +87,9 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It reads every source, reconciles and checks them against the register rules, drafts the brief with sources and
    lists the open questions, showing each step as a task. It asks only what the files do not settle (the two cutoffs
    and the brief date), in one question card. With the sample files the register's Standards sheet settles them.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The follow-up notes to owners stay as drafts and nothing is sent. The accepted register is
-   never changed: every change is a proposal on a Change log sheet with a column for the chief of staff's decision.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The follow-up notes to owners stay as drafts and nothing is sent. The accepted register
+   is never changed: every change is a proposal on a Change log sheet with a column for the chief of staff's decision.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the CEO register and decision log, the minutes and meeting notes, the business

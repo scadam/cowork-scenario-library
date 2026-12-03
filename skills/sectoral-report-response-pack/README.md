@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`sectoral-report-response-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/sectoral-report-response-pack/sectoral-report-response-pack.zip) | The packaged skill: `sectoral-report-response-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`sectoral-report-response-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/sectoral-report-response-pack/sectoral-report-response-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/sectoral-report-response-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/sectoral-report-response-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/sectoral-report-response-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -45,26 +45,37 @@ Type this in Cowork after adding the skill:
 Help me respond to a sectoral report
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Register these sectoral reports in the tracker"
-- "Prepare the response pack for these reports"
 - "Allocate the requirements to the disciplines"
-- "Which deadlines are at risk?"
+- "Which deadlines are at risk"
 - "Map each requirement to our evidence"
 
 The first of these is the prompt the scenario page shows today. To go straight to the sample files without the
 question, add "with the sample files", for example "Help me respond to a sectoral report with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the sectoral-report-response-pack skill: Help me respond to a sectoral report
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - sectoral-report-response-pack.md | This guide. |
-| sectoral-report-response-pack.zip | The skill: SKILL.md, the scripts that do every count, date and check and build every file, the welcome card and three reference notes (the response rules, the writing guide and where to find the sources in Microsoft 365). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| sectoral-report-response-pack.zip | The skill: SKILL.md, the scripts that do every count, date and check and build every file, the welcome card and three reference notes (the response rules, the writing guide and where to find the sources in Microsoft 365). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | sectoral-report-response-pack - sample files.zip | 13 made-up sources for Contoso Advisory's response to four authority reports on the Riverside Logistics Park planning application, notified in November 2026, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | sectoral-report-response-pack - test output.zip | What the skill produced from the sample files: the requirements compliance matrix, the response draft, the "What Cowork did" web page and the result card. |
-| sectoral-report-response-pack - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| sectoral-report-response-pack - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -77,8 +88,8 @@ question, add "with the sample files", for example "Help me respond to a sectora
 4. It works through four tasks named as on the scenario page: "Reads the rules", "Maps to evidence", "Checks dates and
    gaps" and "Drafts the pack". It asks only for what the files do not settle, such as a notification date that is
    not recorded.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The briefings to the discipline leads stay as drafts.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The briefings to the discipline leads stay as drafts.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today on their own. On those four files it registers the same 18 requirements, finds

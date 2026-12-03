@@ -1,7 +1,7 @@
 # Help me with my credit memo and underwriting package
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-credit-memo/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me with my credit memo and underwriting package"></a><br>
-<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the credit memo and underwriting package for a credit analyst when a deal enters credit.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-credit-memo.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-credit-memo/prepare-credit-memo.zip) | The packaged skill: `prepare-credit-memo/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-credit-memo.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-credit-memo/prepare-credit-memo.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-credit-memo/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-credit-memo/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-credit-memo/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,22 +44,33 @@ Type this in Cowork after adding the skill:
 Help me with my credit memo and underwriting package
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Draft the credit memo for this deal"
 - "List the policy exceptions for this loan"
 - "Check this term sheet against the credit policy"
-- "Draft the questions for the deal team"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me with my credit memo and underwriting package with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-credit-memo skill: Help me with my credit memo and underwriting package
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-credit-memo.md | This guide. |
-| prepare-credit-memo.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and two reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-credit-memo.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and two reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-credit-memo - sample files.zip | 13 made-up sources for a Contoso Financial Services credit committee in December 2026, plus a guide. Your own files are never touched. |
 | prepare-credit-memo - test output.zip | What the skill produced from the sample files: the credit memo workbook, the credit memo, the "What Cowork did" web page and the result card. |
 | prepare-credit-memo - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
@@ -75,8 +86,8 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It reads the financials, drafts the memo, lists the policy exceptions and drafts the deal-team questions, showing
    each step as a task. The questions for the deal team also appear in the chat, one line each with who answers and
    by when.
-5. It saves three files and shows a result card: the key figures, the items for review, what the checks found and
-   which file to open first.
+5. It saves three files and shows a result card: the key figures, the items for review, every check with its result
+   and which file to open first.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 sample files offered on the current scenario page (financials and model, term sheet, prior approvals and exposure,

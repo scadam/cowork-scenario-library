@@ -1,9 +1,9 @@
 # Help me with HR system change intake and release checks
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/hr-system-change-impact-and-design-pack/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me with HR system change intake and release checks"></a><br>
-<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
-> **Prepares the design review pack for one HR system change request for an HR systems analyst.**
+> **Prepares the design review pack for one HR system change request for an in-house HR systems analyst.**
 
 <table>
 <tr><td><b>Who it is for</b></td><td>HR systems analyst</td></tr>
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`hr-system-change-impact-and-design-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/hr-system-change-impact-and-design-pack/hr-system-change-impact-and-design-pack.zip) | The packaged skill: `hr-system-change-impact-and-design-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`hr-system-change-impact-and-design-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/hr-system-change-impact-and-design-pack/hr-system-change-impact-and-design-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/hr-system-change-impact-and-design-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/hr-system-change-impact-and-design-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/hr-system-change-impact-and-design-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,26 +44,36 @@ Type this in Cowork after adding the skill:
 Help me with HR system change intake and release checks
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare the design review pack for this HR system change request"
 - "Check this change request against the pay policy and the configuration"
-- "Show the disagreements first, with both sources"
-- "Which pay rules, mappings and reports does this change touch"
 - "Build the test checklist for this change"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me with HR system change intake and release checks with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the hr-system-change-impact-and-design-pack skill: Help me with HR system change intake and release checks
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - hr-system-change-impact-and-design-pack.md | This guide. |
-| hr-system-change-impact-and-design-pack.zip | The skill: SKILL.md, the scripts that do every check and build every file, the welcome card and three reference notes (finding the sources, writing the pack, the release check rules). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| hr-system-change-impact-and-design-pack.zip | The skill: SKILL.md, the scripts that do every check and build every file, the welcome card and three reference notes (finding the sources, writing the pack, the release check rules). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | hr-system-change-impact-and-design-pack - sample files.zip | 12 made-up sources for change request CR-2026-118 at Contoso Health Services, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | hr-system-change-impact-and-design-pack - test output.zip | What the skill produced from the sample files: the test checklist and evidence log (workbook), the change impact assessment (document), the "What Cowork did" web page and the result card. |
-| hr-system-change-impact-and-design-pack - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| hr-system-change-impact-and-design-pack - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -79,8 +89,8 @@ To go straight to the sample files without the question, add "with the sample fi
    allowances, proration, payroll earning types, the age of each test result against the last change to its rule,
    and the build window before the change freeze. Cowork writes only the explanations, the questions, the owner notes
    and the release note, and a check holds every number and citation to the evidence.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The owner notes and the release note are drafts, and nothing is sent.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The owner notes and the release note are drafts, and nothing is sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the change request, the configuration and policy export, the test evidence and

@@ -1,7 +1,7 @@
 # Help me build my weekly campaign and loyalty insight pack
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-campaign-insight-pack/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me build my weekly campaign and loyalty insight pack"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the weekly campaign and loyalty insight pack for a loyalty and marketing insight analyst.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-campaign-insight-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-campaign-insight-pack/prepare-campaign-insight-pack.zip) | The packaged skill: `prepare-campaign-insight-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-campaign-insight-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-campaign-insight-pack/prepare-campaign-insight-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-campaign-insight-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-campaign-insight-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-campaign-insight-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -45,22 +45,33 @@ Type this in Cowork after adding the skill:
 Help me build my weekly campaign and loyalty insight pack
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare this week's campaign and loyalty insight pack"
 - "Compare each campaign with plan for this week"
-- "Draft re-allocation options for the chief marketing officer"
 - "Which campaigns are over their spend limit this week"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me build my weekly campaign and loyalty insight pack with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-campaign-insight-pack skill: Help me build my weekly campaign and loyalty insight pack
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-campaign-insight-pack.md | This guide. |
-| prepare-campaign-insight-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (writing the narrative, finding the sources, the house rules). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-campaign-insight-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (writing the narrative, finding the sources, the house rules). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-campaign-insight-pack - sample files.zip | 12 made-up sources for week 46 of 2026 at Contoso Retail, plus a guide. They include the four files the scenario page offers today, under the same names and with the same figures. Your own files are never touched. |
 | prepare-campaign-insight-pack - test output.zip | What the skill produced from the sample files: the insight pack workbook, the Word insight pack, the "What Cowork did" web page and the result card. |
 | prepare-campaign-insight-pack - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
@@ -78,8 +89,8 @@ To go straight to the sample files without the question, add "with the sample fi
    its target, test the agencies' explanations against the data, check that the loyalty figures tie out and grade the
    competitor notes. Cowork writes the explanations, the options' evidence and the questions for the agencies, and a
    check holds every number to the evidence.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The questions for the agencies stay as drafts.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The questions for the agencies stay as drafts.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today (the campaign performance data, the loyalty programme data, the market and
@@ -173,6 +184,6 @@ Made-up data for Contoso Retail, a fictional department store and cafe chain wit
   are figures from comparable accounts, not a promise for your team.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces the app's current skill `competitor-report-drafting`, because that skill drafts a competitor
+- This skill replaces the app's current skill `competitor-and-market-intelligence-brief`, because that skill drafts a competitor
   intelligence report and does not compare campaigns with their plan, read loyalty data or prepare re-allocation
   options.

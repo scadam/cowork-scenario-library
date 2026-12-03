@@ -1,9 +1,9 @@
 # Help me build my RFQ response pack
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/rfq-response-pack/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me build my RFQ response pack"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
-> **Builds the RFQ response pack for a quotation and application engineer.**
+> **Builds the RFQ response pack for a manufacturer's quotation and application engineer.**
 
 <table>
 <tr><td><b>Who it is for</b></td><td>Quotation and application engineer</td></tr>
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`rfq-response-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/rfq-response-pack/rfq-response-pack.zip) | The packaged skill: `rfq-response-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`rfq-response-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/rfq-response-pack/rfq-response-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/rfq-response-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/rfq-response-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/rfq-response-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,26 +44,36 @@ Type this in Cowork after adding the skill:
 Help me build my RFQ response pack
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
-- "Check the draft for anything out of date"
 - "Build the requirements and deviations matrix for this RFQ"
-- "Which requirements of this RFQ are not met yet?"
-- "Are any deviations no longer needed?"
+- "Which requirements of this RFQ are not met yet"
 - "Draft the quote pack from approved content"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me build my RFQ response pack with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the rfq-response-pack skill: Help me build my RFQ response pack
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - rfq-response-pack.md | This guide. |
-| rfq-response-pack.zip | The skill: SKILL.md, the scripts that do every check and calculation and build every file, the welcome card and three reference notes (writing guide, review rules, finding the sources). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| rfq-response-pack.zip | The skill: SKILL.md, the scripts that do every check and calculation and build every file, the welcome card and three reference notes (writing guide, review rules, finding the sources). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | rfq-response-pack - sample files.zip | 13 made-up sources for RFQ FM-8841 from Fabrikam Motors to Contoso Manufacturing, plus a guide. Your own files are never touched. |
 | rfq-response-pack - test output.zip | What the skill produced from the sample files: the requirements and deviations matrix, the quote pack draft, the "What Cowork did" web page and the result card. |
-| rfq-response-pack - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| rfq-response-pack - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -75,8 +85,8 @@ To go straight to the sample files without the question, add "with the sample fi
    it uses anything.
 4. It reads every page, builds the matrix, drafts from approved content and routes the gaps, showing each step as a
    task. It asks only what the files do not settle.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The drafted messages stay as drafts.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The drafted messages stay as drafts.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 sample files offered on the current scenario page (requirements register, cost workbook, technical proposal draft 2

@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`tax-review-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/tax-review-pack/tax-review-pack.zip) | The packaged skill: `tax-review-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`tax-review-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/tax-review-pack/tax-review-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/tax-review-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/tax-review-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/tax-review-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,36 @@ Type this in Cowork after adding the skill:
 Help me put together my tax review pack
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Tie out the draft return to the workpapers for this engagement"
 - "Which K-1s are missing or amended for this client?"
 - "Get this engagement ready for manager review"
-- "List the missing evidence before the manager review"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me put together my tax review pack with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the tax-review-pack skill: Help me put together my tax review pack
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - tax-review-pack.md | This guide. |
-| tax-review-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the information, how the evidence is judged, and how to write the pack). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| tax-review-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the information, how the evidence is judged, and how to write the pack). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | tax-review-pack - sample files.zip | 11 made-up sources for the tax year 2025 engagement of Litware Investment Partners LP, a partnership client of Contoso Advisory, plus a guide. Your own files are never touched. |
 | tax-review-pack - test output.zip | What the skill produced from the sample files: the missing evidence list (workbook), the review pack with evidence per line (document), the "What Cowork did" web page and the result card. |
-| tax-review-pack - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| tax-review-pack - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -75,8 +86,8 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It reads the rules, maps every return line to its evidence, checks the dates and gaps and drafts the pack, showing
    each step as a task. It asks only what the files do not settle, such as the review deadline or the tolerance.
 5. It saves three files and shows a result card: whether the engagement is ready for the review, the items for review,
-   what the checks found and which file to open first. The client request, the covering email to the manager and the
-   note to the preparers stay as drafts in the pack and are never sent.
+   every check with its result and which file to open first. The client request, the covering email to the manager and
+   the note to the preparers stay as drafts in the pack and are never sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 sample files offered on the current scenario page (draft return and workpapers, trial balance and K-1 documents, review

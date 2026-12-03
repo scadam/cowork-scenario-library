@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-bill-fiscal-impact-brief.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-bill-fiscal-impact-brief/prepare-bill-fiscal-impact-brief.zip) | The packaged skill: `prepare-bill-fiscal-impact-brief/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-bill-fiscal-impact-brief.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-bill-fiscal-impact-brief/prepare-bill-fiscal-impact-brief.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-bill-fiscal-impact-brief/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-bill-fiscal-impact-brief/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-bill-fiscal-impact-brief/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,36 @@ Type this in Cowork after adding the skill:
 Help me write a bill and fiscal impact brief
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare the fiscal impact brief for this bill"
-- "What does the amended bill cost the council?"
-- "Analyse the bill as amended against our statutes and budget"
+- "What does the amended bill cost the council"
 - "Draft the questions for the policy team on this bill"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me write a bill and fiscal impact brief with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-bill-fiscal-impact-brief skill: Help me write a bill and fiscal impact brief
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-bill-fiscal-impact-brief.md | This guide. |
-| prepare-bill-fiscal-impact-brief.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-bill-fiscal-impact-brief.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-bill-fiscal-impact-brief - sample files.zip | 14 made-up sources for Contoso City Council and the Public Spaces Safety and Liability Bill, version 3, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-bill-fiscal-impact-brief - test output.zip | What the skill produced from the sample files: the fiscal estimate workings, the impact brief, the "What Cowork did" web page and the result card. |
-| prepare-bill-fiscal-impact-brief - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-bill-fiscal-impact-brief - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -74,7 +85,7 @@ To go straight to the sample files without the question, add "with the sample fi
    it uses anything.
 4. It works through four tasks named as on the scenario page: "Reads the rules", "Maps to evidence", "Checks dates and
    gaps" and "Drafts the pack".
-5. It saves three files and shows a result card: the cost, the items for review, what the checks found and which
+5. It saves three files and shows a result card: the cost, the items for review, every check with its result and which
    file to open first.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
@@ -170,6 +181,6 @@ Made-up data for Contoso City Council, a fictional city government, for a region
   brief stays a draft until the Director of government relations approves it.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces impact-assessment-pack on this page, because that skill assesses a firm's regulatory change for
+- This skill replaces regulatory-change-impact-assessment on this page, because that skill assesses a firm's regulatory change for
   a risk committee, whereas this page's work is pricing a bill clause by clause and year by year for a council
   committee.

@@ -1,7 +1,7 @@
-# Help me back-check drawings and P&IDs
+# Help me check a new drawing and P&ID revision against the last review
 
-<p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/back-check-pid-drawings/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me back-check drawings and P&amp;IDs"></a><br>
-<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/back-check-pid-drawings/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me check a new drawing and P&amp;ID revision against the last review"></a><br>
+<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Back-checks a new revision of P&IDs and drawings for a discipline engineer and document controller.**
 
@@ -9,7 +9,7 @@
 <tr><td><b>Who it is for</b></td><td>Discipline engineer and document controller</td></tr>
 <tr><td><b>Industry</b></td><td>⚡ Energy and utilities</td></tr>
 <tr><td><b>Function</b></td><td>📐 Engineering</td></tr>
-<tr><td><b>Say this in Cowork</b></td><td><code>Help me back-check drawings and P&amp;IDs</code></td></tr>
+<tr><td><b>Say this in Cowork</b></td><td><code>Help me check a new drawing and P&amp;ID revision against the last review</code></td></tr>
 <tr><td><b>Four tasks</b></td><td>Reads every revision → Traces each comment → Checks the standards → Reports findings</td></tr>
 <tr><td><b>What you get</b></td><td>📊 Discrepancy list with locations · 📝 Back-check report · 💬 Comments for the originator · 🌐 What Cowork did</td></tr>
 </table>
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`back-check-pid-drawings.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/back-check-pid-drawings/back-check-pid-drawings.zip) | The packaged skill: `back-check-pid-drawings/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`back-check-pid-drawings.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/back-check-pid-drawings/back-check-pid-drawings.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/back-check-pid-drawings/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/back-check-pid-drawings/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/back-check-pid-drawings/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -42,32 +42,43 @@ Industry: Energy and utilities. Role: Discipline engineer and document controlle
 Type this in Cowork after adding the skill:
 
 ```
-Help me back-check drawings and P&IDs
+Help me check a new drawing and P&ID revision against the last review
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
-- "Back-check the new revision of our P&IDs"
+- "Back-check drawings and P&IDs"
 - "Trace the comments of the last drawing review"
-- "Check these P&IDs against the line list and our standard"
 - "List the discrepancies on these drawings by location"
 
 To go straight to the sample files without the question, add "with the sample files", for example
-"Help me back-check drawings and P&IDs with the sample files".
+"Help me check a new drawing and P&ID revision against the last review with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the back-check-pid-drawings skill: Help me check a new drawing and P&ID revision against the last review
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - back-check-pid-drawings.md | This guide. |
-| back-check-pid-drawings.zip | The skill: SKILL.md, the scripts that do every comparison and check and build every file, the welcome card and three reference notes (finding the sources, writing the narrative, and the back-check rules). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| back-check-pid-drawings.zip | The skill: SKILL.md, the scripts that do every comparison and check and build every file, the welcome card and three reference notes (finding the sources, writing the narrative, and the back-check rules). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | back-check-pid-drawings - sample files.zip | 13 made-up sources for Contoso Energy, a fictional gas utility, for the revision C review of the P&IDs of its Northgate compressor station, Train 2 upgrade, in November 2026, plus a guide. Your own files are never touched. |
 | back-check-pid-drawings - test output.zip | What the skill produced from the sample files: the discrepancy list with locations (workbook), the back-check report (document), the "What Cowork did" web page and the result card. |
-| back-check-pid-drawings - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| back-check-pid-drawings - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
-1. The user asks "Help me back-check drawings and P&IDs".
+1. The user asks "Help me check a new drawing and P&ID revision against the last review".
 2. Cowork shows a welcome card: what it will do (the four steps on the scenario page), what the user gets back, that
    the user stays in charge, and that everything stays in their Microsoft 365 tenant.
 3. If the request does not say where the information comes from, Cowork asks one question: use the sample files, use
@@ -76,9 +87,9 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It reads every revision, traces each comment, checks the standards and reports the findings, showing each step as a
    task. It asks only what the files do not settle, such as which earlier revision to compare with, in one question
    card.
-5. It saves three files and shows a result card: the key figures, the items for review, what the checks found and
-   which file to open first. The comments for the originator, the cover note, the note to the engineering manager and
-   the query to process safety are drafted in the report and the workbook and are never sent.
+5. It saves three files and shows a result card: the key figures, the items for review, every check with its result
+   and which file to open first. The comments for the originator, the cover note, the note to the engineering manager
+   and the query to process safety are drafted in the report and the workbook and are never sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 sample files offered on the current scenario page (P&ID register and drawing content, line list and data sheets,

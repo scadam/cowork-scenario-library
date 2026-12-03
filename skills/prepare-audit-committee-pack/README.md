@@ -1,7 +1,7 @@
 # Help me with my audit committee deliverables
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-audit-committee-pack/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me with my audit committee deliverables"></a><br>
-<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the audit committee deliverables for an audit senior on a client's annual compliance review.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-audit-committee-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-audit-committee-pack/prepare-audit-committee-pack.zip) | The packaged skill: `prepare-audit-committee-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-audit-committee-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-audit-committee-pack/prepare-audit-committee-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-audit-committee-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-audit-committee-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-audit-committee-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,22 +44,33 @@ Type this in Cowork after adding the skill:
 Help me with my audit committee deliverables
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Draft the audit committee pack from the workpapers and findings"
 - "Tie each statement in the committee pack to its workpaper"
-- "Which review notes must I clear before the committee papers go out?"
-- "List the open items for the client before the audit committee"
+- "Which review notes must I clear before the committee papers go out"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me with my audit committee deliverables with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-audit-committee-pack skill: Help me with my audit committee deliverables
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-audit-committee-pack.md | This guide. |
-| prepare-audit-committee-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (writing the pack, the review rules and where to find the information). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-audit-committee-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (writing the pack, the review rules and where to find the information). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-audit-committee-pack - sample files.zip | 11 made-up sources for Contoso Advisory's annual compliance review of its client Alpine Ski House, year to 30 September 2026, plus a guide. They include the four files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-audit-committee-pack - test output.zip | What the skill produced from the sample files: the review notes workbook, the draft report to the audit committee, the "What Cowork did" web page and the result card. |
 | prepare-audit-committee-pack - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
@@ -76,9 +87,9 @@ To go straight to the sample files without the question, add "with the sample fi
    gaps" and "Drafts the pack". Scripts re-perform every condition on every row, tie each statement in the results
    summary to its workpaper and the source data, rate the findings by the firm's standard, follow up last year's
    findings, work back the timetable from the papers deadline and rank the review notes.
-5. It saves three files and shows a result card: the result, the findings for the committee, what the checks found
-   and which file to open first. It then offers the open items for the client, listed by owner with the reply date.
-   The drafts to the client and the engagement partner are never sent.
+5. It saves three files and shows a result card: the result, the findings for the committee, every check with its
+   result and which file to open first. It then offers the open items for the client, listed by owner with the reply
+   date. The drafts to the client and the engagement partner are never sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 files the scenario page offers today on their own. With those four files it re-performs the 18 conditions to the same
@@ -172,7 +183,7 @@ for the year to September 2026. It is safe to use and share. Use your own files 
   client's head of environment approves management's responses.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces `conditions-evidence-map` on this page, because that skill builds an approval holder's evidence
+- This skill replaces `approval-conditions-compliance-report` on this page, because that skill builds an approval holder's evidence
   map for its regulator, while this scenario is an audit senior preparing a client's audit committee deliverables from
   workpapers, findings and management responses.
 - In the richer sample set the audit senior is Elliot Woodward, the persona of the demo, where the page's four files

@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-program-status-report.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-program-status-report/prepare-program-status-report.zip) | The packaged skill: `prepare-program-status-report/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-program-status-report.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-program-status-report/prepare-program-status-report.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-program-status-report/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-program-status-report/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-program-status-report/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,36 @@ Type this in Cowork after adding the skill:
 Help me write my weekly program status report
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare this week's program status report"
 - "Which milestone slips need escalating this week"
 - "Rate the workstreams against the baseline"
-- "Check the tracker against this week's decisions"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me write my weekly program status report with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-program-status-report skill: Help me write my weekly program status report
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-program-status-report.md | This guide. |
-| prepare-program-status-report.zip | The skill: SKILL.md, the scripts that do every rating, date and amount and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-program-status-report.zip | The skill: SKILL.md, the scripts that do every rating, date and amount and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-program-status-report - sample files.zip | 12 made-up sources for week 47 of 2026 of program SK-26 at Contoso Manufacturing, plus a guide. Your own files are never touched. |
 | prepare-program-status-report - test output.zip | What the skill produced from the sample files: the escalation list workbook, the weekly status report, the "What Cowork did" web page and the result card. |
-| prepare-program-status-report - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-program-status-report - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -75,8 +86,8 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It reads every source, reconciles and checks them, drafts with sources and lists the open questions, showing each
    step as a task. Every milestone is measured against the approved baseline, the week's decisions are applied, every
    customer date is checked and the escalation rule is applied to every Friday update since the baseline took effect.
-5. It saves three files and shows a result card: the overall rating, the escalations, the items for review, what the
-   checks found and which file to open first. On request it lists the actions and owners in the chat.
+5. It saves three files and shows a result card: the overall rating, the escalations, the items for review, every
+   check with its result and which file to open first. On request it lists the actions and owners in the chat.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the
 three sample files offered on the current scenario page (plan and tracker, logs and commitments, meeting notes and
@@ -163,5 +174,5 @@ Made-up data for Contoso Manufacturing, a fictional maker of industrial pumps, f
   customer.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces `forecast-challenge-pack`, which the scenario page offers today, because that skill ranks
+- This skill replaces `monthly-business-review-briefing`, which the scenario page offers today, because that skill ranks
   finance forecast exceptions for a CFO rather than writing a program status report with escalations.

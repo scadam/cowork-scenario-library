@@ -1,7 +1,7 @@
 # Help me with my shortage and S&OP exception brief
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-shortage-exception-brief/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me with my shortage and S&amp;OP exception brief"></a><br>
-<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the daily shortage brief and the S&OP exceptions for a production and materials planner.**
 
@@ -11,7 +11,7 @@
 <tr><td><b>Function</b></td><td>📦 Supply chain planning</td></tr>
 <tr><td><b>Say this in Cowork</b></td><td><code>Help me with my shortage and S&amp;OP exception brief</code></td></tr>
 <tr><td><b>Four tasks</b></td><td>Reads planning exceptions → Ranks shortages by impact → Sets out the options → Drafts expedite requests</td></tr>
-<tr><td><b>What you get</b></td><td>📊 Shortage list with impact and options · 📊 Expedite request drafts (unsent) · 📝 S&amp;OP exceptions summary</td></tr>
+<tr><td><b>What you get</b></td><td>📊 Shortage list with impact and options · 📊 Expedite request drafts (unsent) · 📝 S&amp;OP exceptions summary · 🌐 What Cowork did</td></tr>
 </table>
 
 **▶ [Watch the movie](https://scadam.github.io/cowork-scenario-library/skills/prepare-shortage-exception-brief/movie.html)** · **⬇ [Download the skill](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-shortage-exception-brief/prepare-shortage-exception-brief.zip)** · 🗂 [Sample files](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-shortage-exception-brief/sample-files.zip) · 📦 [Example output](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-shortage-exception-brief/example-output.zip) · 📄 [What Cowork did](https://scadam.github.io/cowork-scenario-library/skills/prepare-shortage-exception-brief/what-cowork-did.html) · 🏠 [All skills](https://github.com/scadam/cowork-scenario-library#browse-by-industry)
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-shortage-exception-brief.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-shortage-exception-brief/prepare-shortage-exception-brief.zip) | The packaged skill: `prepare-shortage-exception-brief/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-shortage-exception-brief.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-shortage-exception-brief/prepare-shortage-exception-brief.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-shortage-exception-brief/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-shortage-exception-brief/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-shortage-exception-brief/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,26 +44,37 @@ Type this in Cowork after adding the skill:
 Help me with my shortage and S&OP exception brief
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Build today's shortage brief"
-- "Which shortages will stop a line?"
+- "Which shortages will stop a line"
 - "Rank the shortages by the customer orders at risk"
 - "Prepare the S&OP exceptions for the supply review"
-- "Draft the expedite requests"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me with my shortage and S&OP exception brief with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-shortage-exception-brief skill: Help me with my shortage and S&OP exception brief
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-shortage-exception-brief.md | This guide. |
-| prepare-shortage-exception-brief.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (planning rules, writing guide, finding the sources). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-shortage-exception-brief.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (planning rules, writing guide, finding the sources). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-shortage-exception-brief - sample files.zip | 12 made-up sources for the planning run of 22 November 2026 at the Cedar plant of Contoso Manufacturing, plus a guide. Your own files are never touched. |
 | prepare-shortage-exception-brief - test output.zip | What the skill produced from the sample files: the shortage workbook, the S&OP exceptions summary, the "What Cowork did" web page and the result card. |
-| prepare-shortage-exception-brief - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-shortage-exception-brief - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -77,8 +88,8 @@ To go straight to the sample files without the question, add "with the sample fi
    requests, showing each step as a task. Scripts take the newest supplier date for every purchase order, net stock
    week by week against the work orders, rank shortages by the value of customer orders at risk and re-run the plan
    for every option.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. The drafts stay drafts.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. The drafts stay drafts.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the three
 sample files offered on the current scenario page (MRP exceptions and PO confirmations, supplier mail, schedule and
@@ -164,5 +175,5 @@ and weeks 48 to 53. It is safe to use and share. Use your own files when you are
   premium. The brief stays a draft until the VP supply chain approves it.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces the app's `schedule-assessment-pack`, because that skill assesses a monthly project schedule
+- This skill replaces the app's `schedule-and-milestone-early-warning`, because that skill assesses a monthly project schedule
   update, while this scenario is about MRP shortages, supplier dates and S&OP exceptions.

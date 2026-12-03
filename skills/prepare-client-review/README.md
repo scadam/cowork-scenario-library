@@ -1,7 +1,7 @@
 # Help me prepare for my client reviews
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-client-review/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me prepare for my client reviews"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares a client review for an insurance agency leader or financial planner.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-client-review.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-client-review/prepare-client-review.zip) | The packaged skill: `prepare-client-review/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-client-review.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-client-review/prepare-client-review.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-client-review/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-client-review/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-client-review/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,37 @@ Type this in Cowork after adding the skill:
 Help me prepare for my client reviews
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare my client review brief"
-- "What has changed for this client since the last review?"
+- "What has changed for this client since the last review"
 - "Find the gaps in this household's cover"
 - "Draft the follow-ups for my client review"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me prepare for my client reviews with the sample files".
 
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-client-review skill: Help me prepare for my client reviews
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
+
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-client-review.md | This guide. |
-| prepare-client-review.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the information, writing the brief, and the suitability checks with their fallback rules). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-client-review.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the information, writing the brief, and the suitability checks with their fallback rules). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-client-review - sample files.zip | 10 made-up sources for a client review at Contoso Insurance on Wednesday 2 December 2026, plus a guide. Your own files are never touched. |
 | prepare-client-review - test output.zip | What the skill produced from the sample files: the client review workbook, the client review brief, the "What Cowork did" web page and the result card. |
-| prepare-client-review - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-client-review - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -76,9 +88,9 @@ To go straight to the sample files without the question, add "with the sample fi
    Health detail is masked and other clients are left out before Cowork reads the notes. In "Finds the context" Cowork
    confirms each fact that changed since the last review with an exact quote, and the script refuses any quote it
    cannot find in its source.
-5. It saves three files and shows a result card: the key figures, the items for review, what the checks found and
-   which file to open first. The follow-ups stay drafts. When the user works on their own data, Cowork may offer to
-   put them in the user's Outlook drafts folder, never sent.
+5. It saves three files and shows a result card: the key figures, the items for review, every check with its result
+   and which file to open first. The follow-ups stay drafts. When the user works on their own data, Cowork may offer
+   to put them in the user's Outlook drafts folder, never sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the four
 sample files offered on the current scenario page on their own (policy holdings and claims, client notes, product
@@ -174,6 +186,6 @@ share. Use your own files when you are ready.
   year across 40 planners), as an indication rather than a commitment.
 - The demo page is a re-creation of the Cowork screens, built from the real cards and files in the test output. The
   processing steps are shown as a time-lapse.
-- This skill replaces `offering-investment-pack`, which the scenario page shows today, because that skill prepares an
+- This skill replaces `offering-and-pipeline-alignment`, which the scenario page shows today, because that skill prepares an
   IT services practice's investment pack from CRM opportunities and Microsoft platform changes rather than a planner's
   client review.

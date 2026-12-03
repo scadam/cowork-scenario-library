@@ -1,7 +1,7 @@
 # Help me build my monthly people insight pack for business leaders
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-people-insight-pack/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me build my monthly people insight pack for business leaders"></a><br>
-<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the monthly people insight pack for an HR business partner.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-people-insight-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-people-insight-pack/prepare-people-insight-pack.zip) | The packaged skill: `prepare-people-insight-pack/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-people-insight-pack.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-people-insight-pack/prepare-people-insight-pack.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-people-insight-pack/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-people-insight-pack/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-people-insight-pack/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,36 @@ Type this in Cowork after adding the skill:
 Help me build my monthly people insight pack for business leaders
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare the monthly people pack for each business unit"
-- "Which teams are most at risk of losing people?"
+- "Which teams are most at risk of losing people"
 - "Check the leaders' notes against the HR data"
-- "Draft people actions for each business unit leader"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me build my monthly people insight pack for business leaders with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-people-insight-pack skill: Help me build my monthly people insight pack for business leaders
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-people-insight-pack.md | This guide. |
-| prepare-people-insight-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the sources, writing the pack and the people data rules). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-people-insight-pack.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (finding the sources, writing the pack and the people data rules). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-people-insight-pack - sample files.zip | 11 made-up sources for the October 2026 people pack of Contoso Insurance, plus a guide. Your own files are never touched. |
 | prepare-people-insight-pack - test output.zip | What the skill produced from the sample files: the regretted-attrition risk list, the monthly people pack by business unit, the "What Cowork did" web page and the result card. |
-| prepare-people-insight-pack - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-people-insight-pack - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -77,8 +88,8 @@ To go straight to the sample files without the question, add "with the sample fi
    months, absence, the survey change, days open against the time-to-fill targets, the risk rating of each unit and
    the key people at risk. Cowork writes the commentary, the status of each leader statement, the actions and the
    drafts, and a check holds every number and citation to the evidence before anything is built.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first.
 
 Privacy is built in. Employees appear only by employee ID, and only on the restricted "Key people at risk" sheet of the
 workbook. The document, the web page, the cards and the drafts carry no IDs and no names of employees, no individual

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copilot Cowork scenario library</title>
+<style>body{font:16px/1.5 "Segoe UI",system-ui,sans-serif;margin:0;display:grid;place-items:center;min-height:100vh;background:#f5f7fb;color:#1b1a2e}
+main{max-width:560px;padding:32px}a{color:#0f6cbd}</style></head>
+<body><main><h1>This page has moved</h1><p id="msg">Opening the scenario library…</p></main>
+<script>
+const MOVED = {"client-call-preparation-and-report":"client-call-preparation-and-follow-up","tender-first-draft":"treasury-tenders-and-due-diligence-questionnaires","kyc-review-workplan":"kyc-refresh-and-due-diligence-file","supplier-due-diligence":"supplier-onboarding-and-assurance-checks","assemble-case-briefs":"payment-investigations-queue","draft-paper":"board-and-committee-papers","draft-in-the-customer-success-managers-voice":"at-risk-user-re-engagement","impact-assessment-pack":"regulatory-change-impact-assessment","underwriting-narrative":"policy-renewal-pack","review-pack-draft":"monthly-group-finance-and-planning-review-pack","eight-d-response-review":"supplier-corrective-action-8d","conditions-evidence-map":"approval-conditions-compliance-report","schedule-assessment-pack":"schedule-and-milestone-early-warning","commercial-bid-evaluation-draft":"commercial-bid-evaluation","competitor-report-drafting":"competitor-and-market-intelligence-brief","level-subcontract-bids":"tender-clarifications-and-bid-leveling","daily-executive-brief":"daily-exception-to-decision-brief","boq-intake-read-build":"bills-of-quantities-pricing-readiness","forecast-challenge-pack":"monthly-business-review-briefing","weekly-hotel-report":"weekly-property-performance-review","escalation-fact-pack":"complex-case-and-escalation-handling","flux-statement-builder":"quarterly-balance-sheet-and-pnl-flux-review","offering-investment-pack":"offering-and-pipeline-alignment","revenue-contract-review":"contract-to-billing-assurance","review-specification-alignment":"design-to-specification-check","renewal-brief-drafter":"corporate-contract-analysis","billed-vs-entitled-reconciliation":"contract-to-billing-reconciliation","tender-intake-register":"enterprise-tender-response"};
+const p = location.pathname, m = p.match(/\/skills\/([a-z0-9-]+)(\/.*)?$/);
+const root = p.slice(0, p.indexOf('/skills/') > -1 ? p.indexOf('/skills/') + 1 : p.lastIndexOf('/') + 1);
+if (m && MOVED[m[1]]) { location.replace(p.replace('/skills/' + m[1], '/skills/' + MOVED[m[1]]) + location.search + location.hash); }
+else { document.getElementById('msg').innerHTML = 'This page is not in the library. <a href="' + root + '">Open the scenario library</a>.'; }
+</script></body></html>

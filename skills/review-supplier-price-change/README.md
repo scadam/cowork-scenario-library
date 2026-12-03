@@ -1,9 +1,9 @@
 # Help me review a supplier price change
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/review-supplier-price-change/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me review a supplier price change"></a><br>
-<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
-> **Reviews a supplier's price change claim for a buyer.**
+> **Reviews a supplier's price change claim for a manufacturing buyer.**
 
 <table>
 <tr><td><b>Who it is for</b></td><td>Buyer</td></tr>
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`review-supplier-price-change.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/review-supplier-price-change/review-supplier-price-change.zip) | The packaged skill: `review-supplier-price-change/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`review-supplier-price-change.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/review-supplier-price-change/review-supplier-price-change.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/review-supplier-price-change/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/review-supplier-price-change/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/review-supplier-price-change/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,36 @@ Type this in Cowork after adding the skill:
 Help me review a supplier price change
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Check this supplier price increase against the contract"
-- "How much of this price claim does the contract support?"
+- "How much of this price claim does the contract support"
 - "Prepare an approval note for a supplier price change"
-- "Draft a reply to the supplier's price notice"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me review a supplier price change with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the review-supplier-price-change skill: Help me review a supplier price change
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - review-supplier-price-change.md | This guide. |
-| review-supplier-price-change.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (writing the review, finding the sources, how the price clauses are tested). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| review-supplier-price-change.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and three reference notes (writing the review, finding the sources, how the price clauses are tested). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | review-supplier-price-change - sample files.zip | 12 made-up sources for a Fabrikam price claim received by Contoso Manufacturing in November 2026, plus a guide. Your own files are never touched. |
 | review-supplier-price-change - test output.zip | What the skill produced from the sample files: the claim check workbook, the claim check and approval note, the "What Cowork did" web page and the result card. |
-| review-supplier-price-change - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| review-supplier-price-change - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -75,7 +86,7 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It reads the history, builds the evidence pack, tests each claim and drafts the reply, showing each step as a task.
    It asks only for what the files do not settle, such as which notice to review when there are several.
 5. It saves three files and shows a result card: the amount claimed and the amount supported, the items for review,
-   what the checks found and which file to open first. The reply to the supplier stays a draft.
+   every check with its result and which file to open first. The reply to the supplier stays a draft.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the three
 sample files offered on the current scenario page (the notice, the agreement's price clauses and the indices workbook):

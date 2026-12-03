@@ -1,7 +1,7 @@
 # Help me review our lease obligations
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/lease-obligation-review/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me review our lease obligations"></a><br>
-<sub>Click the picture to play the 1:37 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the monthly lease obligation and expiration review for one asset area, for a land and lease analyst.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`lease-obligation-review.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/lease-obligation-review/lease-obligation-review.zip) | The packaged skill: `lease-obligation-review/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`lease-obligation-review.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/lease-obligation-review/lease-obligation-review.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/lease-obligation-review/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/lease-obligation-review/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/lease-obligation-review/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,7 +44,7 @@ Type this in Cowork after adding the skill:
 Help me review our lease obligations
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Build the obligation pack for the acreage-preservation meeting"
 - "Complete the obligation tracker from the new land-system export"
@@ -54,15 +54,27 @@ These prompts also start it, because they match the "Use when" list in the skill
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me review our lease obligations with the sample files".
 
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the lease-obligation-review skill: Help me review our lease obligations
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
+
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - lease-obligation-review.md | This guide. |
-| lease-obligation-review.zip | The skill: SKILL.md, the scripts that do every date calculation and build every file, the welcome card and three reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| lease-obligation-review.zip | The skill: SKILL.md, the scripts that do every date calculation and build every file, the welcome card and three reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | lease-obligation-review - sample files.zip | 13 made-up sources for the Eastfield asset area of Contoso Energy and the land-system export of 2 November 2026, plus a guide. They include the three files the scenario page offers today, under the same names. Your own files are never touched. |
 | lease-obligation-review - test output.zip | What the skill produced from the sample files: the obligations and expiry register, the exceptions for review, the "What Cowork did" web page and the result card. |
-| lease-obligation-review - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| lease-obligation-review - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -75,9 +87,9 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It works through four tasks named as on the scenario page: "Reads every agreement", "Compares with billing", "Flags
    each difference" and "Drafts corrections". Every status is measured from the land-system export date, only
    executed amendments change a date, and each payment and drilling date is tied to its evidence.
-5. It saves three files and shows a result card: the key figures, the items for review, what the checks found and
-   which file to open first. The four drafts (a routing note to the land manager with counsel copied, and requests to
-   accounts payable, drilling and lease records) stay unsent.
+5. It saves three files and shows a result card: the key figures, the items for review, every check with its result
+   and which file to open first. The four drafts (a routing note to the land manager with counsel copied, and requests
+   to accounts payable, drilling and lease records) stay unsent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the
 three files the scenario page offers today (the land-system export, the amendments, schedule and payments workbook

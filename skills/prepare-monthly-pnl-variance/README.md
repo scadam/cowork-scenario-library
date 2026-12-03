@@ -1,7 +1,7 @@
 # Help me write my monthly P&L variance commentary
 
 <p align="center"><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-monthly-pnl-variance/movie.html"><img src="poster.png" width="720" alt="Play the movie: Help me write my monthly P&amp;L variance commentary"></a><br>
-<sub>Click the picture to play the 1:38 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
+<sub>Click the picture to play the 1:36 movie: a re-creation of Cowork running this skill on the made-up sample files.</sub></p>
 
 > **Prepares the monthly P&L variance pack for an FP&A analyst.**
 
@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-monthly-pnl-variance.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-monthly-pnl-variance/prepare-monthly-pnl-variance.zip) | The packaged skill: `prepare-monthly-pnl-variance/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-monthly-pnl-variance.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-monthly-pnl-variance/prepare-monthly-pnl-variance.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-monthly-pnl-variance/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-monthly-pnl-variance/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-monthly-pnl-variance/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,37 @@ Type this in Cowork after adding the skill:
 Help me write my monthly P&L variance commentary
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare the monthly P&L variance pack"
 - "Explain this month's P&L against budget"
-- "Which variances are material this month?"
+- "Which P&L variances are material this month"
 - "Flag unsupported variances"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me write my monthly P&L variance commentary with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-monthly-pnl-variance skill: Help me write my monthly P&L variance commentary
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-monthly-pnl-variance.md | This guide. |
-| prepare-monthly-pnl-variance.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and two reference notes. Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-monthly-pnl-variance.zip | The skill: SKILL.md, the scripts that do every calculation and build every file, the welcome card and two reference notes. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-monthly-pnl-variance - sample files.zip | 13 made-up sources for the October 2026 close of Contoso Financial Services, plus a guide. They include the three files the scenario page offers today, under the same names. Your own files are never touched. |
 | prepare-monthly-pnl-variance - test output.zip | What the skill produced from the sample files: the variance workbook, the commentary, the "What Cowork did" web page and the result card. |
-| prepare-monthly-pnl-variance - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-monthly-pnl-variance - demo.html | A 96-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -74,8 +86,8 @@ To go straight to the sample files without the question, add "with the sample fi
    it uses anything.
 4. It works through four tasks named as on the scenario page: "Ties out the inputs", "Ranks the variances", "Finds the
    drivers" and "Drafts commentary".
-5. It saves three files and shows a result card: the result, the items for the review, what the checks found and which
-   file to open first.
+5. It saves three files and shows a result card: the result, the items for the review, every check with its result and
+   which file to open first.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the three
 files the scenario page offers today (the P&L close extract, last month's commentary and the budget owner notes) on

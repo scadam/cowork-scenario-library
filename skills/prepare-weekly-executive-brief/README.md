@@ -20,7 +20,7 @@
 
 | File | What it is |
 |---|---|
-| [`prepare-weekly-executive-brief.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-weekly-executive-brief/prepare-weekly-executive-brief.zip) | The packaged skill: `prepare-weekly-executive-brief/SKILL.md` with its scripts and references. Upload it in Cowork (Customize → Skills). |
+| [`prepare-weekly-executive-brief.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-weekly-executive-brief/prepare-weekly-executive-brief.zip) | The packaged skill: `SKILL.md` at the top, with its scripts and references beside it. To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | [`sample-files.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-weekly-executive-brief/sample-files.zip) | Made-up input files to try the skill with. The skill can also create them: say "use the sample files". |
 | [`example-output.zip`](https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-weekly-executive-brief/example-output.zip) | What the skill produced from the sample files: the files it saved, its "What Cowork did" page and its result card. |
 | [`movie.html`](https://scadam.github.io/cowork-scenario-library/skills/prepare-weekly-executive-brief/movie.html) | The movie: one self-contained page that plays in any browser. |
@@ -44,25 +44,36 @@ Type this in Cowork after adding the skill:
 Help me with my weekly executive brief and decision log
 ```
 
-These prompts also start it, because they match the "Use when" list in the skill's description:
+These prompts also start it, because the skill's description lists them:
 
 - "Prepare this week's executive brief"
 - "Update the decision log for the executive committee"
 - "Which decisions are due this week"
-- "What should the CEO challenge this week"
 
 To go straight to the sample files without the question, add "with the sample files", for example
 "Help me with my weekly executive brief and decision log with the sample files".
+
+## If Cowork does not pick the skill
+
+Cowork chooses a skill from its name and its description. If it answers without this skill, or uses a different one,
+put the skill's name at the start of the prompt:
+
+```
+Use the prepare-weekly-executive-brief skill: Help me with my weekly executive brief and decision log
+```
+
+If you added an earlier version of this skill, remove it first, whatever its name. When two skills have the same name,
+Cowork keeps both and adds a number to the newer one.
 
 ## What is in this folder
 
 | File | What it is |
 |---|---|
 | README - prepare-weekly-executive-brief.md | This guide. |
-| prepare-weekly-executive-brief.zip | The skill: SKILL.md, the scripts that do every count, date and check and build every file, the welcome card and three reference notes (finding the sources, writing the brief, the rules and defaults). Add it in Cowork (Customize, Skills, Add, Upload skill). |
+| prepare-weekly-executive-brief.zip | The skill: SKILL.md, the scripts that do every count, date and check and build every file, the welcome card and three reference notes (finding the sources, writing the brief, the rules and defaults). To add it, open Cowork, select Plugins in the left menu, then Add > Upload, and choose this zip file. |
 | prepare-weekly-executive-brief - sample files.zip | 11 made-up sources for week 47 of 2026 at Contoso Insurance Group, plus a guide. Your own files are never touched. |
 | prepare-weekly-executive-brief - test output.zip | What the skill produced from the sample files: the decision log workbook, the one-page weekly brief, the "What Cowork did" web page and the result card. |
-| prepare-weekly-executive-brief - demo.html | A 97-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
+| prepare-weekly-executive-brief - demo.html | A 98-second demo that plays in any browser: a re-creation of Cowork running the skill on the sample files, using the real cards and files from the test output. |
 
 ## How the run goes
 
@@ -76,8 +87,8 @@ To go straight to the sample files without the question, add "with the sample fi
 4. It reads every source, reconciles and checks them, drafts the brief with sources and lists the open questions,
    showing each step as a task. It asks only what the files do not settle (the reporting date, the readers and the
    source cut-off), in one question card.
-5. It saves three files and shows a result card: the result, the items for review, what the checks found and which
-   file to open first. Notes to owners stay as drafts and nothing is sent.
+5. It saves three files and shows a result card: the result, the items for review, every check with its result and
+   which file to open first. Notes to owners stay as drafts and nothing is sent.
 
 The skill can create the sample files itself, so "use the sample files" needs no download. It also works with the three
 sample files offered on the current scenario page (business unit updates and KPIs, risk and incident reports, and the
