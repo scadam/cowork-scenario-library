@@ -1262,6 +1262,59 @@
       "movie_length": "1:36"
     },
     {
+      "skill": "asset-based-lending-screening-memo-and-credit-pack",
+      "scenario_id": "prepare-an-asset-based-lending-screening-memo-and-credit-pack",
+      "title": "Help me prepare an asset-based lending screening memo and credit pack",
+      "prompt": "Help me prepare an asset-based lending screening memo and credit pack",
+      "prompts": [
+        "Build the screening memo and credit pack for this deal",
+        "Recalculate the borrowing base from this certificate and ageing",
+        "Roll forward the screening pack with the new financials",
+        "Show me where the sources disagree"
+      ],
+      "industry": "Financial services",
+      "function": "Risk and compliance (asset-based lending)",
+      "persona": "Asset-based lending analyst",
+      "summary": "Prepares the screening model and screening memo for one asset-based lending deal for an asset-based lending analyst, before the screening committee.",
+      "description": "Help me prepare an asset-based lending screening memo and credit pack: prepares the screening model and screening memo for an asset-based lending (ABL) analyst before a deal goes to the screening committee. Reads the deal package, recomputes eligible receivables, inventory availability and the borrowing base under the bank's screening guide, checks the borrower's certificate and the information memorandum against it, spreads the financials and fills the factual rating inputs. Also use when asked to \"build the screening memo and credit pack for this deal\", \"recalculate the borrowing base from this certificate and ageing\", \"roll forward the screening pack with the new financials\" or \"show me where the sources disagree\". Do NOT use for the full credit memo when a deal enters credit (use prepare-credit-memo instead), KYC reviews (use kyc-refresh-and-due-diligence-file instead), pricing, setting a rating grade or approving credit.",
+      "tasks": [
+        "Reads the deal package",
+        "Rebuilds the borrowing base",
+        "Checks sources and rules",
+        "Drafts the screening pack"
+      ],
+      "outputs": [
+        "Screening model",
+        "Screening memo and credit pack",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Screening request and proposed terms",
+        "Asset-based lending screening guide",
+        "Receivables ageing by debtor, 30 November 2026",
+        "Borrowing base certificate, 30 November 2026",
+        "Stock report by category, 30 November 2026",
+        "Inventory appraisal summary, June 2026",
+        "Financial statements and management accounts",
+        "Information memorandum extract, September 2026",
+        "Notes from the management call",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/asset-based-lending-screening-memo-and-credit-pack",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/asset-based-lending-screening-memo-and-credit-pack/asset-based-lending-screening-memo-and-credit-pack.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/asset-based-lending-screening-memo-and-credit-pack/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/asset-based-lending-screening-memo-and-credit-pack/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/asset-based-lending-screening-memo-and-credit-pack/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/asset-based-lending-screening-memo-and-credit-pack/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/asset-based-lending-screening-memo-and-credit-pack/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/asset-based-lending-screening-memo-and-credit-pack/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:38"
+    },
+    {
       "skill": "prepare-month-close-variance-packet",
       "scenario_id": "month-close-variance-packet",
       "title": "Help me build my month-close variance packet",
