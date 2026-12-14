@@ -3,6 +3,7 @@
 ## 14 December 2026
 
 - **Added** [`prepare-site-incident-escalation`](skills/prepare-site-incident-escalation): Help me prepare the escalation for a confirmed site incident. For the site safety manager in engineering, construction and real estate.
+- **Added** [`draft-borrower-section-credit-rationale`](skills/draft-borrower-section-credit-rationale): Help me draft the borrower section of my credit rationale. For the credit analyst in financial services.
 
 ## Version 2, 3 December 2026
 

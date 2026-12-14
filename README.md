@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://scadam.github.io/cowork-scenario-library/"><img src="assets/banner.png" alt="Copilot Cowork scenario library: 60 skills across 13 industries, each with a movie" width="100%"></a>
+  <a href="https://scadam.github.io/cowork-scenario-library/"><img src="assets/banner.png" alt="Copilot Cowork scenario library: 61 skills across 13 industries, each with a movie" width="100%"></a>
 </p>
 
 # Copilot Cowork scenario library
 
-60 ready-made skills for **Microsoft 365 Copilot Cowork**, across 13 industries and the business
+61 ready-made skills for **Microsoft 365 Copilot Cowork**, across 13 industries and the business
 functions that run them: finance, sales, risk, operations, engineering, procurement, the executive office and more.
 Each skill comes with a short **movie** of Cowork doing the work, **made-up sample files** to try it on and an
 **example of what it produces**. They were built from real field work and made anonymous: every company, person and
 figure in them is fictional. Download a skill, add it to Cowork and run it on your own data.
 
-<p align="center"><img alt="60 skills" src="https://img.shields.io/badge/skills-60-0F6CBD?style=for-the-badge"> <img alt="13 industries" src="https://img.shields.io/badge/industries-13-5B5FC7?style=for-the-badge"> <img alt="8 business functions" src="https://img.shields.io/badge/functions-8-0E7A6E?style=for-the-badge"> <img alt="60 movies" src="https://img.shields.io/badge/movies-60-C239B3?style=for-the-badge"> <img alt="Sample data: made up" src="https://img.shields.io/badge/sample%20data-made%20up-8A5300?style=for-the-badge"></p>
+<p align="center"><img alt="61 skills" src="https://img.shields.io/badge/skills-61-0F6CBD?style=for-the-badge"> <img alt="13 industries" src="https://img.shields.io/badge/industries-13-5B5FC7?style=for-the-badge"> <img alt="8 business functions" src="https://img.shields.io/badge/functions-8-0E7A6E?style=for-the-badge"> <img alt="61 movies" src="https://img.shields.io/badge/movies-61-C239B3?style=for-the-badge"> <img alt="Sample data: made up" src="https://img.shields.io/badge/sample%20data-made%20up-8A5300?style=for-the-badge"></p>
 
 <p align="center">
   <b><a href="https://scadam.github.io/cowork-scenario-library/">🎬 Open the gallery</a></b> ·
@@ -57,7 +57,7 @@ Version 2 (3 December 2026) corrects every skill after field testing.
 
 | | Industry | Skills | What we see in the field |
 |---|---|:---:|---|
-| 🏦 | [Financial services](#financial-services) | 9 | Regulated, document-heavy work moves first, and people stay accountable for every decision. |
+| 🏦 | [Financial services](#financial-services) | 10 | Regulated, document-heavy work moves first, and people stay accountable for every decision. |
 | 🏭 | [Manufacturing](#manufacturing) | 9 | The largest teams are planners, program managers and engineers. Quotes, supplier quality and shortages carry the value. |
 | ⚡ | [Energy and utilities](#energy) | 6 | Engineering and project controls carry the value: drawing checks, early warnings and lease obligations. |
 | 🏗️ | [Engineering, construction and real estate](#construction-and-real-estate) | 6 | Tendering and commercial control lead, where one issue caught early matters most. |
@@ -75,7 +75,7 @@ Version 2 (3 December 2026) corrects every skill after field testing.
 
 ### 🏦 Financial services
 
-<sub>9 skills · Regulated, document-heavy work moves first, and people stay accountable for every decision.</sub>
+<sub>10 skills · Regulated, document-heavy work moves first, and people stay accountable for every decision.</sub>
 
 <table>
 <tr>
@@ -159,7 +159,14 @@ Prepares the monthly P&amp;L variance pack for an FP&amp;A analyst.<br>
 <sub>You get: 📊 Variance workbook · 📝 Commentary with sources</sub><br>
 ▶ <a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-monthly-pnl-variance/movie.html"><b>Watch the movie</b></a> <sub>1:36</sub> · ⬇ <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-monthly-pnl-variance/prepare-monthly-pnl-variance.zip">Download the skill</a> · 🗂 <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-monthly-pnl-variance/sample-files.zip">Sample files</a> · 📄 <a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-monthly-pnl-variance/what-cowork-did.html">What Cowork did</a> · 📘 <a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/prepare-monthly-pnl-variance">Details</a>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://scadam.github.io/cowork-scenario-library/skills/draft-borrower-section-credit-rationale/movie.html"><img src="skills/draft-borrower-section-credit-rationale/poster.png" width="400" alt="Play the movie: Help me draft the borrower section of my credit rationale"></a><br>
+<b>Help me draft the borrower section of my credit rationale</b><br>
+<sub>👤 Credit analyst · Risk and compliance (credit risk)</sub><br>
+Drafts the cited borrower section of a corporate credit rationale for a credit analyst, in the organisation's own writing standard, from files the analyst permits and permitted public checks.<br>
+<sub>You get: 📊 Borrower evidence workbook · 📝 Borrower section</sub><br>
+▶ <a href="https://scadam.github.io/cowork-scenario-library/skills/draft-borrower-section-credit-rationale/movie.html"><b>Watch the movie</b></a> <sub>1:36</sub> · ⬇ <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-borrower-section-credit-rationale/draft-borrower-section-credit-rationale.zip">Download the skill</a> · 🗂 <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-borrower-section-credit-rationale/sample-files.zip">Sample files</a> · 📄 <a href="https://scadam.github.io/cowork-scenario-library/skills/draft-borrower-section-credit-rationale/what-cowork-did.html">What Cowork did</a> · 📘 <a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/draft-borrower-section-credit-rationale">Details</a>
+</td>
 </tr>
 </table>
 
@@ -801,7 +808,8 @@ Every skill also belongs to one of 8 business functions. Choose a title for its 
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/treasury-tenders-and-due-diligence-questionnaires">Help me with my treasury tenders and due-diligence questionnaires</a></td><td>🏦&nbsp;Financial services</td><td>RFP and due-diligence specialist</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/treasury-tenders-and-due-diligence-questionnaires/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/treasury-tenders-and-due-diligence-questionnaires/treasury-tenders-and-due-diligence-questionnaires.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/tender-clarifications-and-bid-leveling">Help me with tender clarifications and bid leveling</a></td><td>🏗️&nbsp;Engineering, construction and real estate</td><td>Estimator and bid manager</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/tender-clarifications-and-bid-leveling/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/tender-clarifications-and-bid-leveling/tender-clarifications-and-bid-leveling.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/competitor-and-market-intelligence-brief">Help me write a competitor and market intelligence brief</a></td><td>⚡&nbsp;Energy and utilities</td><td>Strategy and market analyst</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/competitor-and-market-intelligence-brief/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/competitor-and-market-intelligence-brief/competitor-and-market-intelligence-brief.zip">⬇&nbsp;Skill</a></td></tr>
-<tr><td rowspan="6" valign="top">🛡️&nbsp;<b>Risk and compliance</b><br><sub>6 skills</sub></td><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/regulatory-change-impact-assessment">Help me assess the impact of a regulatory change</a></td><td>☂️&nbsp;Insurance</td><td>Regulatory change lead</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/regulatory-change-impact-assessment/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/regulatory-change-impact-assessment/regulatory-change-impact-assessment.zip">⬇&nbsp;Skill</a></td></tr>
+<tr><td rowspan="7" valign="top">🛡️&nbsp;<b>Risk and compliance</b><br><sub>7 skills</sub></td><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/regulatory-change-impact-assessment">Help me assess the impact of a regulatory change</a></td><td>☂️&nbsp;Insurance</td><td>Regulatory change lead</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/regulatory-change-impact-assessment/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/regulatory-change-impact-assessment/regulatory-change-impact-assessment.zip">⬇&nbsp;Skill</a></td></tr>
+<tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/draft-borrower-section-credit-rationale">Help me draft the borrower section of my credit rationale</a></td><td>🏦&nbsp;Financial services</td><td>Credit analyst</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/draft-borrower-section-credit-rationale/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-borrower-section-credit-rationale/draft-borrower-section-credit-rationale.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/prepare-site-incident-escalation">Help me prepare the escalation for a confirmed site incident</a></td><td>🏗️&nbsp;Engineering, construction and real estate</td><td>Site safety manager</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-site-incident-escalation/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-site-incident-escalation/prepare-site-incident-escalation.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/policy-renewal-pack">Help me put together my policy renewal pack</a></td><td>☂️&nbsp;Insurance</td><td>Renewals specialist</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/policy-renewal-pack/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/policy-renewal-pack/policy-renewal-pack.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/kyc-refresh-and-due-diligence-file">Help me refresh KYC and build the client due-diligence file</a></td><td>🏦&nbsp;Financial services</td><td>KYC and AML analyst</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/kyc-refresh-and-due-diligence-file/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/kyc-refresh-and-due-diligence-file/kyc-refresh-and-due-diligence-file.zip">⬇&nbsp;Skill</a></td></tr>

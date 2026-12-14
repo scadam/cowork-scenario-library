@@ -1212,6 +1212,56 @@
       "movie_length": "1:36"
     },
     {
+      "skill": "draft-borrower-section-credit-rationale",
+      "scenario_id": "draft-the-borrower-section-of-my-credit-rationale",
+      "title": "Help me draft the borrower section of my credit rationale",
+      "prompt": "Help me draft the borrower section of my credit rationale",
+      "prompts": [
+        "Check this borrower section against our writing standard",
+        "Shorten the borrower section without losing the evidence",
+        "Compare these review copies of the borrower section"
+      ],
+      "industry": "Financial services",
+      "function": "Risk and compliance (credit risk)",
+      "persona": "Credit analyst",
+      "summary": "Drafts the cited borrower section of a corporate credit rationale for a credit analyst, in the organisation's own writing standard, from files the analyst permits and permitted public checks.",
+      "description": "Help me draft the borrower section of my credit rationale: prepares the cited borrower (obligor) section of a corporate credit rationale for a credit analyst. Reads every file the analyst permits in full, checks market value and recent news on permitted public sources, drafts each part of the organisation's writing standard with a source under every fact and the credit meaning in the text, and checks structure, length, financial scope, conflicts and gaps. Also use when asked to \"check this borrower section against our writing standard\", \"shorten the borrower section without losing the evidence\" or \"compare these review copies of the borrower section\". Do NOT use for the full credit memo and underwriting package (use prepare-credit-memo instead), KYC refresh files (use kyc-refresh-and-due-diligence-file instead), financial analysis, forecasts, ratings or credit decisions.",
+      "tasks": [
+        "Reads every file in full",
+        "Drafts the cited section",
+        "Checks the draft",
+        "Builds the review files"
+      ],
+      "outputs": [
+        "Borrower evidence workbook",
+        "Borrower section",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Proseware Packaging Group annual report 2025",
+        "Proseware Packaging Group investor presentation, third quarter 2026",
+        "Food and healthcare packaging outlook 2026",
+        "Market data capture, 30 November 2026",
+        "Public news check, 30 November 2026",
+        "Borrower profile standard",
+        "Request from the relationship manager",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/draft-borrower-section-credit-rationale",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-borrower-section-credit-rationale/draft-borrower-section-credit-rationale.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-borrower-section-credit-rationale/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-borrower-section-credit-rationale/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/draft-borrower-section-credit-rationale/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/draft-borrower-section-credit-rationale/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-borrower-section-credit-rationale/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/draft-borrower-section-credit-rationale/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:36"
+    },
+    {
       "skill": "prepare-month-close-variance-packet",
       "scenario_id": "month-close-variance-packet",
       "title": "Help me build my month-close variance packet",
