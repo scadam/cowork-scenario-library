@@ -1,6 +1,6 @@
 {
   "schema": "cowork-scenario-library/1",
-  "generated": "2026-12-03",
+  "generated": "2026-12-14",
   "library_version": "2",
   "base": "https://github.com/scadam/cowork-scenario-library",
   "pages": "https://scadam.github.io/cowork-scenario-library",
@@ -650,6 +650,56 @@
       "version": "1.1.0",
       "renamed_from": "level-subcontract-bids",
       "movie_length": "1:37"
+    },
+    {
+      "skill": "prepare-site-incident-escalation",
+      "scenario_id": "prepare-the-escalation-for-a-confirmed-site-incident",
+      "title": "Help me prepare the escalation for a confirmed site incident",
+      "prompt": "Help me prepare the escalation for a confirmed site incident",
+      "prompts": [
+        "Who needs to know about this incident?",
+        "Draft the escalation messages for this incident",
+        "Which escalation deadlines have we missed?",
+        "Set up the incident response team list"
+      ],
+      "industry": "Engineering, construction and real estate",
+      "function": "Risk and compliance (health and safety)",
+      "persona": "Site safety manager",
+      "summary": "Prepares the escalation brief for a site safety manager once an incident is confirmed: who must be told at each level, by when, and a message for each, from the approved matrix and role directory.",
+      "description": "Help me prepare the escalation for a confirmed site incident: prepares the escalation brief for a site safety manager once an incident is confirmed. Checks the confirmed incident record, maps each escalation level, trigger and target time from the approved escalation matrix, works out the deadlines and which are already past, finds the approved people in the project role directory, and drafts a sourced brief with a message for each level and a proposed response team. Also use when asked \"who needs to know about this incident?\", \"draft the escalation messages for this incident\", \"which escalation deadlines have we missed?\" or \"set up the incident response team list\". Do NOT use for recording a new, unconfirmed report, running the response on site, checking that corrective actions work, or a leader's daily exception brief (use daily-exception-to-decision-brief instead). Never sends a message, creates a Teams group, files a statutory notice or makes a safety decision.",
+      "tasks": [
+        "Checks the confirmed incident",
+        "Works out the levels and deadlines",
+        "Finds the right people",
+        "Drafts the escalation brief"
+      ],
+      "outputs": [
+        "Escalation brief",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Confirmed incident record INC-0457",
+        "First reports for INC-0457",
+        "Escalation matrix, revision 7",
+        "Project role directory, RD-14",
+        "People lookup results",
+        "Dispatch and receipt log",
+        "Corrective action note CAR-118",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/prepare-site-incident-escalation",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-site-incident-escalation/prepare-site-incident-escalation.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-site-incident-escalation/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-site-incident-escalation/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/prepare-site-incident-escalation/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/prepare-site-incident-escalation/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-site-incident-escalation/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/prepare-site-incident-escalation/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:32"
     },
     {
       "skill": "board-and-committee-papers",

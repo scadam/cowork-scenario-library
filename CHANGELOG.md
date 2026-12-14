@@ -1,5 +1,9 @@
 # Changelog
 
+## 14 December 2026
+
+- **Added** [`prepare-site-incident-escalation`](skills/prepare-site-incident-escalation): Help me prepare the escalation for a confirmed site incident. For the site safety manager in engineering, construction and real estate.
+
 ## Version 2, 3 December 2026
 
 Every skill was corrected after field testing, packaged again, installed in a clean account and run on its sample files.
