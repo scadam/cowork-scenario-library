@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://scadam.github.io/cowork-scenario-library/"><img src="assets/banner.png" alt="Copilot Cowork scenario library: 62 skills across 13 industries, each with a movie" width="100%"></a>
+  <a href="https://scadam.github.io/cowork-scenario-library/"><img src="assets/banner.png" alt="Copilot Cowork scenario library: 63 skills across 13 industries, each with a movie" width="100%"></a>
 </p>
 
 # Copilot Cowork scenario library
 
-62 ready-made skills for **Microsoft 365 Copilot Cowork**, across 13 industries and the business
+63 ready-made skills for **Microsoft 365 Copilot Cowork**, across 13 industries and the business
 functions that run them: finance, sales, risk, operations, engineering, procurement, the executive office and more.
 Each skill comes with a short **movie** of Cowork doing the work, **made-up sample files** to try it on and an
 **example of what it produces**. They were built from real field work and made anonymous: every company, person and
 figure in them is fictional. Download a skill, add it to Cowork and run it on your own data.
 
-<p align="center"><img alt="62 skills" src="https://img.shields.io/badge/skills-62-0F6CBD?style=for-the-badge"> <img alt="13 industries" src="https://img.shields.io/badge/industries-13-5B5FC7?style=for-the-badge"> <img alt="8 business functions" src="https://img.shields.io/badge/functions-8-0E7A6E?style=for-the-badge"> <img alt="62 movies" src="https://img.shields.io/badge/movies-62-C239B3?style=for-the-badge"> <img alt="Sample data: made up" src="https://img.shields.io/badge/sample%20data-made%20up-8A5300?style=for-the-badge"></p>
+<p align="center"><img alt="63 skills" src="https://img.shields.io/badge/skills-63-0F6CBD?style=for-the-badge"> <img alt="13 industries" src="https://img.shields.io/badge/industries-13-5B5FC7?style=for-the-badge"> <img alt="8 business functions" src="https://img.shields.io/badge/functions-8-0E7A6E?style=for-the-badge"> <img alt="63 movies" src="https://img.shields.io/badge/movies-63-C239B3?style=for-the-badge"> <img alt="Sample data: made up" src="https://img.shields.io/badge/sample%20data-made%20up-8A5300?style=for-the-badge"></p>
 
 <p align="center">
   <b><a href="https://scadam.github.io/cowork-scenario-library/">🎬 Open the gallery</a></b> ·
@@ -57,7 +57,7 @@ Version 2 (3 December 2026) corrects every skill after field testing.
 
 | | Industry | Skills | What we see in the field |
 |---|---|:---:|---|
-| 🏦 | [Financial services](#financial-services) | 11 | Regulated, document-heavy work moves first, and people stay accountable for every decision. |
+| 🏦 | [Financial services](#financial-services) | 12 | Regulated, document-heavy work moves first, and people stay accountable for every decision. |
 | 🏭 | [Manufacturing](#manufacturing) | 9 | The largest teams are planners, program managers and engineers. Quotes, supplier quality and shortages carry the value. |
 | ⚡ | [Energy and utilities](#energy) | 6 | Engineering and project controls carry the value: drawing checks, early warnings and lease obligations. |
 | 🏗️ | [Engineering, construction and real estate](#construction-and-real-estate) | 6 | Tendering and commercial control lead, where one issue caught early matters most. |
@@ -75,7 +75,7 @@ Version 2 (3 December 2026) corrects every skill after field testing.
 
 ### 🏦 Financial services
 
-<sub>11 skills · Regulated, document-heavy work moves first, and people stay accountable for every decision.</sub>
+<sub>12 skills · Regulated, document-heavy work moves first, and people stay accountable for every decision.</sub>
 
 <table>
 <tr>
@@ -177,7 +177,14 @@ Prepares the screening model and screening memo for one asset-based lending deal
 <sub>You get: 📊 Screening model · 📽️ Screening memo and credit pack</sub><br>
 ▶ <a href="https://scadam.github.io/cowork-scenario-library/skills/asset-based-lending-screening-memo-and-credit-pack/movie.html"><b>Watch the movie</b></a> <sub>1:38</sub> · ⬇ <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/asset-based-lending-screening-memo-and-credit-pack/asset-based-lending-screening-memo-and-credit-pack.zip">Download the skill</a> · 🗂 <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/asset-based-lending-screening-memo-and-credit-pack/sample-files.zip">Sample files</a> · 📄 <a href="https://scadam.github.io/cowork-scenario-library/skills/asset-based-lending-screening-memo-and-credit-pack/what-cowork-did.html">What Cowork did</a> · 📘 <a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/asset-based-lending-screening-memo-and-credit-pack">Details</a>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://scadam.github.io/cowork-scenario-library/skills/draft-client-term-sheet-from-agreed-terms/movie.html"><img src="skills/draft-client-term-sheet-from-agreed-terms/poster.png" width="400" alt="Play the movie: Help me draft a client term sheet from the agreed terms"></a><br>
+<b>Help me draft a client term sheet from the agreed terms</b><br>
+<sub>👤 Asset-based lending deal associate · Sales and marketing (asset-based lending)</sub><br>
+Drafts the client term sheet from the approved agreed terms for an asset-based lending deal associate, with a field-by-field change log and a re-read that proves every filled term matches the approval.<br>
+<sub>You get: 📝 Client term sheet draft · 📊 Term sheet change log</sub><br>
+▶ <a href="https://scadam.github.io/cowork-scenario-library/skills/draft-client-term-sheet-from-agreed-terms/movie.html"><b>Watch the movie</b></a> <sub>1:37</sub> · ⬇ <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-client-term-sheet-from-agreed-terms/draft-client-term-sheet-from-agreed-terms.zip">Download the skill</a> · 🗂 <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-client-term-sheet-from-agreed-terms/sample-files.zip">Sample files</a> · 📄 <a href="https://scadam.github.io/cowork-scenario-library/skills/draft-client-term-sheet-from-agreed-terms/what-cowork-did.html">What Cowork did</a> · 📘 <a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/draft-client-term-sheet-from-agreed-terms">Details</a>
+</td>
 </tr>
 </table>
 
@@ -805,10 +812,11 @@ Every skill also belongs to one of 8 business functions. Choose a title for its 
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/monthly-group-finance-and-planning-review-pack">Help me with my monthly group finance and planning review pack</a></td><td>🏭&nbsp;Manufacturing</td><td>FP&amp;A manager</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/monthly-group-finance-and-planning-review-pack/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/monthly-group-finance-and-planning-review-pack/monthly-group-finance-and-planning-review-pack.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/quarterly-balance-sheet-and-pnl-flux-review">Help me with my quarterly balance sheet and P&amp;L flux review</a></td><td>💻&nbsp;Technology and IT services</td><td>Revenue and general ledger accountant</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/quarterly-balance-sheet-and-pnl-flux-review/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/quarterly-balance-sheet-and-pnl-flux-review/quarterly-balance-sheet-and-pnl-flux-review.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/prepare-monthly-pnl-variance">Help me write my monthly P&amp;L variance commentary</a></td><td>🏦&nbsp;Financial services</td><td>FP&amp;A analyst</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-monthly-pnl-variance/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-monthly-pnl-variance/prepare-monthly-pnl-variance.zip">⬇&nbsp;Skill</a></td></tr>
-<tr><td rowspan="14" valign="top">🤝&nbsp;<b>Sales and marketing</b><br><sub>14 skills</sub></td><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/offering-and-pipeline-alignment">Help me align our offerings with the demand in our account pipeline</a></td><td>💻&nbsp;Technology and IT services</td><td>Client account lead and practice lead</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/offering-and-pipeline-alignment/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/offering-and-pipeline-alignment/offering-and-pipeline-alignment.zip">⬇&nbsp;Skill</a></td></tr>
+<tr><td rowspan="15" valign="top">🤝&nbsp;<b>Sales and marketing</b><br><sub>15 skills</sub></td><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/offering-and-pipeline-alignment">Help me align our offerings with the demand in our account pipeline</a></td><td>💻&nbsp;Technology and IT services</td><td>Client account lead and practice lead</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/offering-and-pipeline-alignment/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/offering-and-pipeline-alignment/offering-and-pipeline-alignment.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/build-opportunity-radar">Help me build my pipeline opportunity radar</a></td><td>🩺&nbsp;Healthcare and life sciences</td><td>Business development manager</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/build-opportunity-radar/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-opportunity-radar/build-opportunity-radar.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/rfq-response-pack">Help me build my RFQ response pack</a></td><td>🏭&nbsp;Manufacturing</td><td>Quotation and application engineer</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/rfq-response-pack/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/rfq-response-pack/rfq-response-pack.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/prepare-campaign-insight-pack">Help me build my weekly campaign and loyalty insight pack</a></td><td>🛍️&nbsp;Retail, consumer and hospitality</td><td>Loyalty and marketing insight analyst</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-campaign-insight-pack/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-campaign-insight-pack/prepare-campaign-insight-pack.zip">⬇&nbsp;Skill</a></td></tr>
+<tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/draft-client-term-sheet-from-agreed-terms">Help me draft a client term sheet from the agreed terms</a></td><td>🏦&nbsp;Financial services</td><td>Asset-based lending deal associate</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/draft-client-term-sheet-from-agreed-terms/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-client-term-sheet-from-agreed-terms/draft-client-term-sheet-from-agreed-terms.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/bills-of-quantities-pricing-readiness">Help me get bills of quantities ready for pricing</a></td><td>🏗️&nbsp;Engineering, construction and real estate</td><td>Quantity surveyor</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/bills-of-quantities-pricing-readiness/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/bills-of-quantities-pricing-readiness/bills-of-quantities-pricing-readiness.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/client-call-preparation-and-follow-up">Help me prepare for client calls and handle the follow-up</a></td><td>🏦&nbsp;Financial services</td><td>Relationship manager</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/client-call-preparation-and-follow-up/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/client-call-preparation-and-follow-up/client-call-preparation-and-follow-up.zip">⬇&nbsp;Skill</a></td></tr>
 <tr><td><a href="https://github.com/scadam/cowork-scenario-library/tree/main/skills/prepare-client-review">Help me prepare for my client reviews</a></td><td>☂️&nbsp;Insurance</td><td>Agency leader and financial planner</td><td><a href="https://scadam.github.io/cowork-scenario-library/skills/prepare-client-review/movie.html">▶&nbsp;Watch</a> · <a href="https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-client-review/prepare-client-review.zip">⬇&nbsp;Skill</a></td></tr>
