@@ -702,6 +702,57 @@
       "movie_length": "1:32"
     },
     {
+      "skill": "incident-reports-into-register-entries",
+      "scenario_id": "turn-this-week-s-incident-reports-into-register-entries",
+      "title": "Help me turn this week's incident reports into register entries",
+      "prompt": "Help me turn this week's incident reports into register entries",
+      "prompts": [
+        "Turn these site chats into register entries",
+        "Which incident reports came in this week and are they all in the register?",
+        "Reconcile the captured incident reports before the cut-off",
+        "Which incidents are past the recording target?"
+      ],
+      "industry": "Engineering, construction and real estate",
+      "function": "Health and safety (risk and compliance)",
+      "persona": "Site safety coordinator",
+      "summary": "Turns the week's captured site incident reports into draft register entries, with severity, clocks and questions for site teams, for a site safety coordinator.",
+      "description": "Help me turn this week's incident reports into register entries: accounts for every captured site incident report against the approved manifest, links follow-ups and duplicates to one incident, proposes type and actual and potential severity from the classification matrix, separates the recording and notification clocks, and drafts the register entries and the questions for site teams, for a site safety coordinator. Gives a draft incident register workbook and an email to the safety manager. Also use when asked to \"turn these site chats into register entries\", \"which incident reports came in this week and are they all in the register\", \"reconcile the captured incident reports before the cut-off\" or \"which incidents are past the recording target\". Do NOT use for an executive decision brief (use daily-exception-to-decision-brief instead), investigating causes, verifying corrective actions or deciding statutory reports. Never notifies anyone, enters a record in the register or sends the email.",
+      "tasks": [
+        "Accounts for every report",
+        "Links reports to incidents",
+        "Checks severity and clocks",
+        "Drafts the register entries"
+      ],
+      "outputs": [
+        "Draft incident register",
+        "Email to the safety manager",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Approved source manifest, 7 to 13 December 2026",
+        "Site chat capture, 7 to 13 December 2026",
+        "Subcontractor email capture, 7 to 13 December 2026",
+        "Incident register export, 14 December 2026",
+        "Incident classification matrix, revision C",
+        "Notification guide, revision B",
+        "Project directory",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/incident-reports-into-register-entries",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/incident-reports-into-register-entries/incident-reports-into-register-entries.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/incident-reports-into-register-entries/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/incident-reports-into-register-entries/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/incident-reports-into-register-entries/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/incident-reports-into-register-entries/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/incident-reports-into-register-entries/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/incident-reports-into-register-entries/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:35"
+    },
+    {
       "skill": "board-and-committee-papers",
       "scenario_id": "board-and-committee-papers-right-first-time",
       "title": "Help me get my board and committee papers right the first time",

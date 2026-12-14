@@ -6,6 +6,7 @@
 - **Added** [`draft-borrower-section-credit-rationale`](skills/draft-borrower-section-credit-rationale): Help me draft the borrower section of my credit rationale. For the credit analyst in financial services.
 - **Added** [`asset-based-lending-screening-memo-and-credit-pack`](skills/asset-based-lending-screening-memo-and-credit-pack): Help me prepare an asset-based lending screening memo and credit pack. For the asset-based lending analyst in financial services.
 - **Added** [`draft-client-term-sheet-from-agreed-terms`](skills/draft-client-term-sheet-from-agreed-terms): Help me draft a client term sheet from the agreed terms. For the asset-based lending deal associate in financial services.
+- **Added** [`incident-reports-into-register-entries`](skills/incident-reports-into-register-entries): Help me turn this week's incident reports into register entries. For the site safety coordinator in engineering, construction and real estate.
 
 ## Version 2, 3 December 2026
 
