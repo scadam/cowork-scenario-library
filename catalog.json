@@ -1315,6 +1315,57 @@
       "movie_length": "1:38"
     },
     {
+      "skill": "draft-client-term-sheet-from-agreed-terms",
+      "scenario_id": "draft-a-client-term-sheet-from-the-agreed-terms",
+      "title": "Help me draft a client term sheet from the agreed terms",
+      "prompt": "Help me draft a client term sheet from the agreed terms",
+      "prompts": [
+        "Update the term sheet with the approved changes",
+        "Put the agreed terms into the client template",
+        "What changed since the last term sheet draft",
+        "Check this term sheet draft against the approval"
+      ],
+      "industry": "Financial services",
+      "function": "Sales and marketing (asset-based lending)",
+      "persona": "Asset-based lending deal associate",
+      "summary": "Drafts the client term sheet from the approved agreed terms for an asset-based lending deal associate, with a field-by-field change log and a re-read that proves every filled term matches the approval.",
+      "description": "Help me draft a client term sheet from the agreed terms: fills the approved client term sheet template with the agreed terms of an approved deal, for a deal associate in an asset-based lending team. Checks the agreed terms register against the credit pack and the credit approval term by term, fills a numbered copy of the template with approved terms only, shows a gap for any term in doubt, logs every field against the last draft, re-reads the saved draft to prove each term matches, and lists client requests that are not approved. Also use when asked to \"update the term sheet with the approved changes\", \"put the agreed terms into the client template\", \"what changed since the last term sheet draft\" or \"check this term sheet draft against the approval\". Do NOT use for writing the credit memo or underwriting package (use prepare-credit-memo instead) or for setting pricing or advance rates. Never sends the term sheet or approves a term.",
+      "tasks": [
+        "Finds the agreed terms",
+        "Checks the approval for each term",
+        "Fills the client template",
+        "Reconciles the draft"
+      ],
+      "outputs": [
+        "Client term sheet draft",
+        "Term sheet change log",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Request: client term sheet for Tailspin Distribution",
+        "Agreed terms register, version 4",
+        "Credit pack version 4: key terms",
+        "Credit approval record, WGB-2026-118",
+        "Client term sheet template, version 3",
+        "Client term sheet, draft version 1",
+        "Client reply to draft version 1",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/draft-client-term-sheet-from-agreed-terms",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-client-term-sheet-from-agreed-terms/draft-client-term-sheet-from-agreed-terms.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-client-term-sheet-from-agreed-terms/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-client-term-sheet-from-agreed-terms/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/draft-client-term-sheet-from-agreed-terms/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/draft-client-term-sheet-from-agreed-terms/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-client-term-sheet-from-agreed-terms/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/draft-client-term-sheet-from-agreed-terms/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:37"
+    },
+    {
       "skill": "prepare-month-close-variance-packet",
       "scenario_id": "month-close-variance-packet",
       "title": "Help me build my month-close variance packet",
