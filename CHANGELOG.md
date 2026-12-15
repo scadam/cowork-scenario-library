@@ -1,5 +1,9 @@
 # Changelog
 
+## 15 December 2026
+
+- **Added** [`draft-first-look-investment-committee-paper`](skills/draft-first-look-investment-committee-paper): Help me draft a first-look investment committee paper. For the investment associate in financial services.
+
 ## 14 December 2026
 
 - **Added** [`prepare-site-incident-escalation`](skills/prepare-site-incident-escalation): Help me prepare the escalation for a confirmed site incident. For the site safety manager in engineering, construction and real estate.
