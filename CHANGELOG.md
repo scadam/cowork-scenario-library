@@ -3,6 +3,18 @@
 ## 15 December 2026
 
 - **Added** [`draft-first-look-investment-committee-paper`](skills/draft-first-look-investment-committee-paper): Help me draft a first-look investment committee paper. For the investment associate in financial services.
+- **Added** [`triage-high-cost-claimants`](skills/triage-high-cost-claimants): Help me triage an employer's high-cost claimants. For the clinical consultant in healthcare and life sciences.
+- **Added** [`screen-inbound-investment-opportunities`](skills/screen-inbound-investment-opportunities): Help me screen inbound investment opportunities against our criteria. For the investment associate in trading houses and conglomerates.
+- **Added** [`log-customer-emails-and-meetings-to-the-right-opportunity`](skills/log-customer-emails-and-meetings-to-the-right-opportunity): Help me log my customer emails and meetings to the right opportunity. For the account manager in technology and IT services.
+- **Added** [`prepare-tax-appeal-statement-of-case`](skills/prepare-tax-appeal-statement-of-case): Help me prepare the statement of case for a tax appeal. For the tax appeal lawyer in public sector.
+- **Added** [`weekly-maintenance-spares-exception-brief`](skills/weekly-maintenance-spares-exception-brief): Help me build my weekly maintenance spares exception brief. For the maintenance planner in manufacturing.
+- **Added** [`map-launch-conflicts-after-a-release-date-moves`](skills/map-launch-conflicts-after-a-release-date-moves): Help me map launch conflicts after a release date moves. For the product launch manager in telecom, media and advertising.
+- **Added** [`prepare-launch-council-pre-read`](skills/prepare-launch-council-pre-read): Help me prepare the launch council pre-read for a date change. For the range launch manager in retail, consumer and hospitality.
+- **Added** [`check-interactions-and-draft-complaint-records`](skills/check-interactions-and-draft-complaint-records): Help me check my interactions and draft complaint records. For the contact centre adviser in financial services.
+- **Added** [`build-escalated-complaint-case-file`](skills/build-escalated-complaint-case-file): Help me build the case file for an escalated complaint. For the complaint specialist in energy and utilities.
+- **Added** [`draft-reply-to-escalated-customer-complaint`](skills/draft-reply-to-escalated-customer-complaint): Help me draft the reply to an escalated customer complaint. For the complaint specialist in energy and utilities.
+- **Added** [`check-spares-readiness-before-schedule-lock`](skills/check-spares-readiness-before-schedule-lock): Help me check spares readiness before the schedule lock. For the maintenance scheduler in manufacturing.
+- **Added** [`check-complaint-reply-against-evidence`](skills/check-complaint-reply-against-evidence): Help me check a complaint reply against the evidence before team-lead review. For the complaint specialist in energy and utilities.
 
 ## 14 December 2026
 
