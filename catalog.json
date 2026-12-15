@@ -374,6 +374,158 @@
       "movie_length": "1:37"
     },
     {
+      "skill": "build-escalated-complaint-case-file",
+      "scenario_id": "build-the-case-file-for-an-escalated-complaint",
+      "title": "Help me build the case file for an escalated complaint",
+      "prompt": "Help me build the case file for an escalated complaint",
+      "prompts": [
+        "Prepare the case pack for this escalated complaint",
+        "Build a sourced chronology for this complaint",
+        "When did we first receive this complaint and was our reply on time",
+        "Refresh the case file with the new evidence"
+      ],
+      "industry": "Energy and utilities",
+      "function": "Operations and customer service (complaints)",
+      "persona": "Complaint specialist",
+      "summary": "Builds the sourced factual case file for one escalated complaint for a complaint specialist at an energy supplier, with every event, date and deadline tied to its source.",
+      "description": "Help me build the case file for an escalated complaint: assembles the sourced factual case file for a complaint specialist at an energy supplier. Builds a chronology in which every event cites its source, separates first receipt from case opening and the dispute scheme's deadline, checks the reply window and lists conflicts and missing evidence to confirm. Delivers a Word case file, a short answer and a web summary. Also use when asked to \"prepare the case pack for this escalated complaint\", \"build a sourced chronology for this complaint\", \"when did we first receive this complaint and was our reply on time\" or \"refresh the case file with the new evidence\". Do NOT use for a retail client service case (use complex-case-and-escalation-handling instead), recalculating a bill, choosing a remedy or drafting the reply. Never sends correspondence or changes a record.",
+      "tasks": [
+        "Reads the case and scope",
+        "Gathers the records",
+        "Builds the sourced chronology",
+        "Checks deadlines and gaps"
+      ],
+      "outputs": [
+        "Escalated complaint case file",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Complaint case and contact export",
+        "Billing and meter export",
+        "The customer's complaint email",
+        "First reply letter",
+        "Dispute scheme notice",
+        "Complaint handling policy",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/build-escalated-complaint-case-file",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-escalated-complaint-case-file/build-escalated-complaint-case-file.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-escalated-complaint-case-file/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-escalated-complaint-case-file/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/build-escalated-complaint-case-file/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/build-escalated-complaint-case-file/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/build-escalated-complaint-case-file/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/build-escalated-complaint-case-file/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:31"
+    },
+    {
+      "skill": "draft-reply-to-escalated-customer-complaint",
+      "scenario_id": "draft-the-reply-to-an-escalated-customer-complaint",
+      "title": "Help me draft the reply to an escalated customer complaint",
+      "prompt": "Help me draft the reply to an escalated customer complaint",
+      "prompts": [
+        "Draft our statement to the dispute scheme",
+        "Update the complaint reply with the team lead's decision",
+        "Write back to a customer whose complaint was escalated",
+        "Check this complaint reply before the team lead approves it"
+      ],
+      "industry": "Energy and utilities",
+      "function": "Customer service (complaints)",
+      "persona": "Complaint specialist",
+      "summary": "Drafts the reply to an escalated customer complaint, and the statement to the dispute scheme, from the complaint, the case export, the accepted facts and the team lead's decision, for a complaint specialist.",
+      "description": "Help me draft the reply to an escalated customer complaint: for a complaint specialist, checks the complaint, the case export, the accepted facts, the team lead's remedy decision and the case deadlines, then drafts the reply and, when the case is with a dispute resolution scheme, the statement to the scheme, in one Word file that follows the approved templates section by section, so every figure and promise traces to a source. Also use when asked to \"draft our statement to the dispute scheme\", \"update the complaint reply with the team lead's decision\", \"write back to a customer whose complaint was escalated\" or \"check this complaint reply before the team lead approves it\". Do NOT use for building the facts and chronology of a complex case (use complex-case-and-escalation-handling instead), recalculating a bill or choosing the remedy. Never sends the reply, chooses a remedy or changes a case, billing or meter record.",
+      "tasks": [
+        "Reads the case and the decision",
+        "Checks the facts and deadlines",
+        "Drafts the reply and statement",
+        "Checks the drafts for approval"
+      ],
+      "outputs": [
+        "Reply and statement drafts",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Customer complaint about the bill of 28 September 2026",
+        "Complaint case export, CMP-2026-0731",
+        "Accepted facts pack, CMP-2026-0731, version 2",
+        "Team lead decision D-2026-118",
+        "Dispute scheme notice EDS-26-5520",
+        "Customer reply template, version 3",
+        "Statement to a dispute scheme, template version 2",
+        "Complaints policy, version 4",
+        "Earlier draft reply, version 0, superseded",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/draft-reply-to-escalated-customer-complaint",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-reply-to-escalated-customer-complaint/draft-reply-to-escalated-customer-complaint.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-reply-to-escalated-customer-complaint/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-reply-to-escalated-customer-complaint/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/draft-reply-to-escalated-customer-complaint/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/draft-reply-to-escalated-customer-complaint/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-reply-to-escalated-customer-complaint/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/draft-reply-to-escalated-customer-complaint/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:31"
+    },
+    {
+      "skill": "check-complaint-reply-against-evidence",
+      "scenario_id": "check-a-complaint-reply-against-the-evidence-before-team-lead-re",
+      "title": "Help me check a complaint reply against the evidence before team-lead review",
+      "prompt": "Help me check a complaint reply against the evidence before team-lead review",
+      "prompts": [
+        "Check the drafts before I send them to the team lead",
+        "What did the first reply miss?",
+        "Tag the root cause for this complaint",
+        "Review this reply against the confirmed evidence"
+      ],
+      "industry": "Energy and utilities",
+      "function": "Customer service (complaints)",
+      "persona": "Complaint specialist",
+      "summary": "Checks an escalated complaint reply and dispute scheme response against the evidence for a complaint specialist, before team-lead review, and drafts a sourced quality note.",
+      "description": "Help me check a complaint reply against the evidence before team-lead review: checks an escalated complaint reply and the response to the dispute scheme for a complaint specialist. Tests each material claim against the original bills, readings, payments and tariff, the accepted findings and the remedy decision, checks the required content and the separate deadlines, explains what the first reply missed, proposes a root-cause tag with bounded comparisons and drafts a sourced quality note. Also use when asked to \"check the drafts before I send them to the team lead\", \"what did the first reply miss?\", \"tag the root cause for this complaint\" or \"review this reply against the confirmed evidence\". Do NOT use for writing a new customer reply, choosing a remedy, building the fact pack for a new escalated case (use complex-case-and-escalation-handling instead) or assessing an employee. Never sends a reply or feedback, approves correspondence or scores a person.",
+      "tasks": [
+        "Checks the facts and figures",
+        "Checks the reply requirements",
+        "Finds what the first reply missed",
+        "Drafts the quality note"
+      ],
+      "outputs": [
+        "Quality note",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Draft customer reply and dispute scheme response, version 2",
+        "Customer complaint from the web form",
+        "First reply to the customer",
+        "Accepted findings and remedy decision",
+        "Billing and readings export for account ACC-51906",
+        "Steady Price tariff terms",
+        "Complaint handling standard, version 4",
+        "Root-cause catalogue and case history",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/check-complaint-reply-against-evidence",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-complaint-reply-against-evidence/check-complaint-reply-against-evidence.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-complaint-reply-against-evidence/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-complaint-reply-against-evidence/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/check-complaint-reply-against-evidence/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/check-complaint-reply-against-evidence/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-complaint-reply-against-evidence/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/check-complaint-reply-against-evidence/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:33"
+    },
+    {
       "skill": "prepare-profit-early-warning",
       "scenario_id": "profit-early-warning",
       "title": "Help me catch profit risks early on my projects",
@@ -1468,6 +1620,57 @@
       "movie_length": "1:32"
     },
     {
+      "skill": "check-interactions-and-draft-complaint-records",
+      "scenario_id": "check-my-interactions-and-draft-complaint-records",
+      "title": "Help me check my interactions and draft complaint records",
+      "prompt": "Help me check my interactions and draft complaint records",
+      "prompts": [
+        "Check my recent calls for complaints I may have missed",
+        "Draft complaint records from these interactions",
+        "Is this quick fix still a complaint",
+        "Prepare these complaint notes for my team manager"
+      ],
+      "industry": "Financial services",
+      "function": "Customer service (complaints handling)",
+      "persona": "Contact centre adviser",
+      "summary": "Checks a contact centre adviser's recent calls, chats and messages for complaints, including ones fixed on the call, and drafts source-linked complaint records for team manager review.",
+      "description": "Help me check my interactions and draft complaint records: checks a contact centre adviser's recent calls, chats and messages for complaints, including ones fixed during the contact, and drafts source-linked complaint records for team manager review. Quotes the customer's words, proposes complaint, enquiry or uncertain for each contact, checks the register and the recording windows, and flags cases for specialists. Delivers a Word review pack and a one-page web summary. Also use when asked to \"check my recent calls for complaints I may have missed\", \"draft complaint records from these interactions\", \"is this quick fix still a complaint\" or \"prepare these complaint notes for my team manager\". Do NOT use for one complex or escalated case (use complex-case-and-escalation-handling instead), final response letters, remedies or complaint reporting to a regulator. Never registers a complaint or sends anything to a customer.",
+      "tasks": [
+        "Reads the interactions",
+        "Spots possible complaints",
+        "Drafts the complaint records",
+        "Checks dates and exceptions"
+      ],
+      "outputs": [
+        "Complaint review pack",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Call transcript CH-1101",
+        "Chat transcript CH-1102",
+        "Call transcript CH-1103",
+        "Secure message and callback CH-1104",
+        "Call transcript CH-1105",
+        "Complaints handling procedure, version 3",
+        "Complaints register extract, 26 November 2026",
+        "Contact log, 23 to 25 November 2026",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/check-interactions-and-draft-complaint-records",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-interactions-and-draft-complaint-records/check-interactions-and-draft-complaint-records.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-interactions-and-draft-complaint-records/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-interactions-and-draft-complaint-records/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/check-interactions-and-draft-complaint-records/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/check-interactions-and-draft-complaint-records/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-interactions-and-draft-complaint-records/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/check-interactions-and-draft-complaint-records/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:32"
+    },
+    {
       "skill": "prepare-month-close-variance-packet",
       "scenario_id": "month-close-variance-packet",
       "title": "Help me build my month-close variance packet",
@@ -1741,6 +1944,57 @@
       "version": "1.1.0",
       "renamed_from": null,
       "movie_length": "1:37"
+    },
+    {
+      "skill": "triage-high-cost-claimants",
+      "scenario_id": "triage-an-employer-s-high-cost-claimants",
+      "title": "Help me triage an employer's high-cost claimants",
+      "prompt": "Help me triage an employer's high-cost claimants",
+      "prompts": [
+        "Prepare the high-cost claimant shortlist for this employer",
+        "Which claimants should our clinicians review first",
+        "Rank these claims extracts with our review rules"
+      ],
+      "industry": "Healthcare and life sciences",
+      "function": "Clinical care management",
+      "persona": "Clinical consultant",
+      "summary": "Prepares one employer group's high-cost claimant review for a clinical consultant: a scored shortlist with approved pathways and blank decisions, and an aggregate employer findings draft.",
+      "description": "Help me triage an employer's high-cost claimants: prepares one employer group's high-cost claimant review for a clinical consultant. Ties every row of the scrubbed claims and eligibility extracts to the manifest, holds cases where feeds overlap, scores cases with the approved review rules, proposes approved pathways with every decision left blank, and drafts aggregate employer findings. Delivers a shortlist workbook and an employer findings draft. Also use when asked to \"prepare the high-cost claimant shortlist for this employer\", \"which claimants should our clinicians review first\" or \"rank these claims extracts with our review rules\". Do NOT use for a pended claims queue (use follow-up-claim-exceptions instead), the month-close variance packet (use prepare-month-close-variance-packet instead), writing clinical rules, diagnosis or treatment. Never contacts members, employers or care partners.",
+      "tasks": [
+        "Assembles the cases",
+        "Ranks the shortlist",
+        "Matches pathways",
+        "Drafts employer findings"
+      ],
+      "outputs": [
+        "Proposed shortlist",
+        "Employer findings draft",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Medical claims extract, Q3 2026",
+        "Carrier claims extract, Q3 2026",
+        "Pharmacy claims extract, Q3 2026",
+        "Eligibility extract, Q3 2026",
+        "Predictive risk scores, Q3 2026",
+        "Care management status, Q3 2026",
+        "Extract manifest, Q3 2026",
+        "Claimant review rules v4",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/triage-high-cost-claimants",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/triage-high-cost-claimants/triage-high-cost-claimants.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/triage-high-cost-claimants/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/triage-high-cost-claimants/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/triage-high-cost-claimants/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/triage-high-cost-claimants/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/triage-high-cost-claimants/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/triage-high-cost-claimants/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:36"
     },
     {
       "skill": "regulatory-change-impact-assessment",
@@ -2524,6 +2778,108 @@
       "movie_length": "1:37"
     },
     {
+      "skill": "weekly-maintenance-spares-exception-brief",
+      "scenario_id": "build-my-weekly-maintenance-spares-exception-brief",
+      "title": "Help me build my weekly maintenance spares exception brief",
+      "prompt": "Help me build my weekly maintenance spares exception brief",
+      "prompts": [
+        "Show which open spares will miss their work order dates",
+        "Draft the follow-ups for the red spares lines",
+        "Explain the conflicting supplier dates on our spares",
+        "Prepare this week's spares review for the maintenance meeting"
+      ],
+      "industry": "Manufacturing",
+      "function": "Maintenance planning (operations)",
+      "persona": "Maintenance planner",
+      "summary": "Prepares the weekly maintenance spares exception brief and register for a maintenance planner, with draft follow-ups that are never sent.",
+      "description": "Help me build my weekly maintenance spares exception brief: reconciles every open purchase requisition and order schedule against the work orders that need the parts, flags lines that will miss the original need date or lack evidence, and drafts the follow-ups, for a maintenance planner. Delivers an exception register workbook, a short Word brief with draft notes (never sent) and a one-page web summary. Also use when asked to \"show which open spares will miss their work order dates\", \"draft the follow-ups for the red spares lines\", \"explain the conflicting supplier dates on our spares\" or \"prepare this week's spares review for the maintenance meeting\". Do NOT use for production material shortages and S&OP exceptions (use prepare-shortage-exception-brief instead), a supplier's price change (use review-supplier-price-change instead), or releasing or approving requisitions and orders. Never changes the ERP system, sends a message or contacts a supplier.",
+      "tasks": [
+        "Reconciles every open line",
+        "Flags timing and evidence risks",
+        "Prepares the follow-up drafts",
+        "Writes the brief and register"
+      ],
+      "outputs": [
+        "Spares exception register",
+        "Spares exception brief",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Open purchase requisitions, 7 December 2026",
+        "Open purchase order schedules, 7 December 2026",
+        "Work order spares requirements, 7 December 2026",
+        "Spares stage rules and next actions",
+        "Purchasing queue directory",
+        "Purchasing inquiries log, 7 December 2026",
+        "Spares exception register, 30 November 2026",
+        "Stores goods-in update, 4 December 2026",
+        "Supplier dispatch update for order 45008811",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/weekly-maintenance-spares-exception-brief",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/weekly-maintenance-spares-exception-brief/weekly-maintenance-spares-exception-brief.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/weekly-maintenance-spares-exception-brief/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/weekly-maintenance-spares-exception-brief/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/weekly-maintenance-spares-exception-brief/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/weekly-maintenance-spares-exception-brief/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/weekly-maintenance-spares-exception-brief/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/weekly-maintenance-spares-exception-brief/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:37"
+    },
+    {
+      "skill": "check-spares-readiness-before-schedule-lock",
+      "scenario_id": "check-spares-readiness-before-the-schedule-lock",
+      "title": "Help me check spares readiness before the schedule lock",
+      "prompt": "Help me check spares readiness before the schedule lock",
+      "prompts": [
+        "Check spares for next week's schedule",
+        "Which work orders are at risk from late parts?",
+        "Run a spares readiness check before schedule lock",
+        "Are the parts ready for next fortnight's jobs?"
+      ],
+      "industry": "Manufacturing",
+      "function": "Operations (maintenance planning)",
+      "persona": "Maintenance scheduler",
+      "summary": "Checks that every spare for the next maintenance window is inspected, allocated and usable before the schedule locks, for a maintenance scheduler.",
+      "description": "Help me check spares readiness before the schedule lock: reconciles every work order and required spare in the next maintenance window against the spares register, stores stock and supplier evidence, for a maintenance scheduler, before the schedule is locked. Counts only inspected, allocated, usable stock as ready, keeps the original need date beside any changed date, shows contradictions with both sources, and gives a readiness workbook that opens on a Summary sheet and a short answer with what the scheduler decides. Also use when asked to \"check spares for next week's schedule\", \"which work orders are at risk from late parts\", \"run a spares readiness check before schedule lock\" or \"are the parts ready for next fortnight's jobs\". Do NOT use for daily production material shortages (use prepare-shortage-exception-brief instead), a supplier's price change (use review-supplier-price-change instead), or chasing suppliers and buyers. Never changes the schedule, updates the ERP system or contacts a supplier.",
+      "tasks": [
+        "Confirms the scope",
+        "Matches every spare to its supply",
+        "Separates risk from accepted changes",
+        "Prepares the readiness review"
+      ],
+      "outputs": [
+        "Spares readiness workbook",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Work orders and components, PM2, 11 to 24 January 2027",
+        "Spares follow-up register, 7 January 2027",
+        "Stores stock and allocations, 7 January 2027",
+        "Supplier confirmations, 7 January 2027",
+        "Spares readiness rules SR-3",
+        "Schedule change log, January 2027",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/check-spares-readiness-before-schedule-lock",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-spares-readiness-before-schedule-lock/check-spares-readiness-before-schedule-lock.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-spares-readiness-before-schedule-lock/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-spares-readiness-before-schedule-lock/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/check-spares-readiness-before-schedule-lock/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/check-spares-readiness-before-schedule-lock/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/check-spares-readiness-before-schedule-lock/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/check-spares-readiness-before-schedule-lock/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:34"
+    },
+    {
       "skill": "tax-review-pack",
       "scenario_id": "tax-review-pack",
       "title": "Help me put together my tax review pack",
@@ -2804,6 +3160,58 @@
       "movie_length": "1:36"
     },
     {
+      "skill": "prepare-tax-appeal-statement-of-case",
+      "scenario_id": "prepare-the-statement-of-case-for-a-tax-appeal",
+      "title": "Help me prepare the statement of case for a tax appeal",
+      "prompt": "Help me prepare the statement of case for a tax appeal",
+      "prompts": [
+        "Draft our statement of case from this case folder",
+        "Map the appellant's points to our evidence",
+        "Update the statement with the senior lawyer's decisions",
+        "What is still missing before the statement goes for senior review"
+      ],
+      "industry": "Public sector",
+      "function": "Legal (in-house legal team)",
+      "persona": "Tax appeal lawyer",
+      "summary": "Prepares the draft statement of case for a tax appeal for a tax appeal lawyer at a tax authority, with the deadline checked, a sourced timeline, every appeal point mapped to evidence and every paragraph cited.",
+      "description": "Help me prepare the statement of case for a tax appeal: prepares the draft statement of case for a tax appeal lawyer at a tax authority, from the case folder the lawyer chooses. Checks the deadline in the tribunal's sending letter and directions, builds a sourced timeline, maps every appeal point to the decision, the review and the evidence, checks the supplied law texts, ties out the amounts, and drafts the statement with a bundle index and a list of documents, every paragraph cited. Also use when asked to \"draft our statement of case from this case folder\", \"map the appellant's points to our evidence\", \"update the statement with the senior lawyer's decisions\" or \"what is still missing before the statement goes for senior review\". Do NOT use for deciding the authority's legal position, new legal research, assembling or paginating the final PDF bundle, or a statutory review decision. Never files, serves or sends anything.",
+      "tasks": [
+        "Checks the deadline",
+        "Builds the timeline",
+        "Maps the appeal points to evidence",
+        "Drafts the statement and checks it"
+      ],
+      "outputs": [
+        "Draft statement of case",
+        "Case working file",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Notice of appeal and points of appeal",
+        "Tribunal sending letter",
+        "Decision letter",
+        "Review conclusion letter",
+        "Correspondence export",
+        "Repairs schedule",
+        "Law extracts",
+        "House outline for a statement of case",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/prepare-tax-appeal-statement-of-case",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-tax-appeal-statement-of-case/prepare-tax-appeal-statement-of-case.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-tax-appeal-statement-of-case/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-tax-appeal-statement-of-case/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/prepare-tax-appeal-statement-of-case/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/prepare-tax-appeal-statement-of-case/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-tax-appeal-statement-of-case/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/prepare-tax-appeal-statement-of-case/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:38"
+    },
+    {
       "skill": "prepare-campaign-insight-pack",
       "scenario_id": "weekly-campaign-and-loyalty-insight-pack",
       "title": "Help me build my weekly campaign and loyalty insight pack",
@@ -3079,6 +3487,54 @@
       "movie_length": "1:37"
     },
     {
+      "skill": "prepare-launch-council-pre-read",
+      "scenario_id": "prepare-the-launch-council-pre-read-for-a-date-change",
+      "title": "Help me prepare the launch council pre-read for a date change",
+      "prompt": "Help me prepare the launch council pre-read for a date change",
+      "prompts": [
+        "Which launch commitments still follow the old date",
+        "Draft the council paper for the launch date change",
+        "Write to the action owners before the launch council",
+        "Record the council's decision on the date change"
+      ],
+      "industry": "Retail, consumer and hospitality",
+      "function": "Marketing (range launch planning)",
+      "persona": "Range launch manager",
+      "summary": "Prepares the launch council pre-read and the follow-up email for a range launch manager when an approved launch date moves.",
+      "description": "Help me prepare the launch council pre-read for a date change: when an approved launch date moves, finds the launch commitments still on the old date, checks that each has an action due before the council, writes a short pre-read that ends in the one decision requested and drafts the follow-up email to the action owners. Also use when asked \"which launch commitments still follow the old date\", \"draft the council paper for the launch date change\", \"write to the action owners before the launch council\" or \"record the council's decision on the date change\". Do NOT use for a board or committee paper in a house template (use board-and-committee-papers instead) or a weekly programme status report (use prepare-program-status-report instead). Never records a decision the council has not taken, and never sends anything.",
+      "tasks": [
+        "Confirms the new date",
+        "Finds the commitments on the old date",
+        "Writes the pre-read",
+        "Drafts the follow-up email"
+      ],
+      "outputs": [
+        "Council pre-read",
+        "Follow-up email",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Harbour launch date change notice",
+        "Harbour launch commitments tracker",
+        "Harbour launch options and actions",
+        "Range launch council calendar",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/prepare-launch-council-pre-read",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-launch-council-pre-read/prepare-launch-council-pre-read.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-launch-council-pre-read/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-launch-council-pre-read/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/prepare-launch-council-pre-read/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/prepare-launch-council-pre-read/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/prepare-launch-council-pre-read/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/prepare-launch-council-pre-read/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:33"
+    },
+    {
       "skill": "offering-and-pipeline-alignment",
       "scenario_id": "practice-pipeline-and-account-alignment",
       "title": "Help me align our offerings with the demand in our account pipeline",
@@ -3297,6 +3753,57 @@
       "movie_length": "1:36"
     },
     {
+      "skill": "log-customer-emails-and-meetings-to-the-right-opportunity",
+      "scenario_id": "log-my-customer-emails-and-meetings-to-the-right-opportunity",
+      "title": "Help me log my customer emails and meetings to the right opportunity",
+      "prompt": "Help me log my customer emails and meetings to the right opportunity",
+      "prompts": [
+        "What should I log to the CRM from today?",
+        "Log this week's customer threads to the right opportunities",
+        "Update my opportunities from my email",
+        "Prepare my CRM to-log list"
+      ],
+      "industry": "Technology and IT services",
+      "function": "Sales (account management)",
+      "persona": "Account manager",
+      "summary": "Prepares the CRM to-log list for an account manager: customer email, chats and meetings screened for restricted topics, matched to open opportunities and drafted with the customer's own words.",
+      "description": "Help me log my customer emails and meetings to the right opportunity: prepares an account manager's CRM to-log list from their customer email, Teams chats and meetings since the last run. Holds back threads that touch the restricted-topics list before matching, suggests one open opportunity of the thread's own customer with reasons and how sure it is, and drafts each activity, and any change to a field the organisation's rules allow, from the customer's own words. Delivers a to-log workbook and a short answer. Also use when asked to \"what should I log to the CRM from today\", \"log this week's customer threads to the right opportunities\", \"update my opportunities from my email\" or \"prepare my CRM to-log list\". Do NOT use for preparing a client call or its follow-up (use client-call-preparation-and-follow-up instead), a quarterly business review pack (use quarterly-business-review-pack instead), support cases, or stage and forecast changes. Never writes to the CRM, sends email or logs anything at account level.",
+      "tasks": [
+        "Gathers your customer threads",
+        "Screens out restricted topics",
+        "Matches each to its opportunity",
+        "Drafts logs and field changes"
+      ],
+      "outputs": [
+        "To-log list",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Mailbox export, 25 November 2026",
+        "Teams chats export, 25 November 2026",
+        "Meeting recaps, 25 November 2026",
+        "Transcript, Fourth Coffee store trial checkpoint",
+        "Restricted-topics list and handling rules",
+        "CRM field-change rules",
+        "CRM opportunities extract, 25 November 2026",
+        "Last to-log list, 24 November 2026",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/log-customer-emails-and-meetings-to-the-right-opportunity",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/log-customer-emails-and-meetings-to-the-right-opportunity/log-customer-emails-and-meetings-to-the-right-opportunity.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/log-customer-emails-and-meetings-to-the-right-opportunity/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/log-customer-emails-and-meetings-to-the-right-opportunity/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/log-customer-emails-and-meetings-to-the-right-opportunity/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/log-customer-emails-and-meetings-to-the-right-opportunity/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/log-customer-emails-and-meetings-to-the-right-opportunity/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/log-customer-emails-and-meetings-to-the-right-opportunity/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:34"
+    },
+    {
       "skill": "corporate-contract-analysis",
       "scenario_id": "corporate-contract-analysis",
       "title": "Help me analyze a corporate contract",
@@ -3467,6 +3974,54 @@
       "movie_length": "1:36"
     },
     {
+      "skill": "map-launch-conflicts-after-a-release-date-moves",
+      "scenario_id": "map-launch-conflicts-after-a-release-date-moves",
+      "title": "Help me map launch conflicts after a release date moves",
+      "prompt": "Help me map launch conflicts after a release date moves",
+      "prompts": [
+        "The launch date moved, which team plans are now wrong?",
+        "Re-check our launch milestones against the new date",
+        "Which launch milestones still use the old date?"
+      ],
+      "industry": "Telecom, media and advertising",
+      "function": "Marketing (product launch)",
+      "persona": "Product launch manager",
+      "summary": "Checks every team's launch milestones against an approved new launch date for a product launch manager, using only current evidence, and drafts a re-plan list and a request to the team owners.",
+      "description": "Help me map launch conflicts after a release date moves: checks every team's launch milestones against the approved new launch date for a product launch manager, and drafts a re-plan list and a request to the team owners. Settles the date only when the sources agree and the change is approved, otherwise sets each date out as a labelled scenario for the decider. Checks each milestone against the agreed window for its kind, the order of dependent steps and the change deadlines, and routes every action to its owner. Also use when asked to \"the launch date moved, which team plans are now wrong?\", \"re-check our launch milestones against the new date\" or \"which launch milestones still use the old date?\". Do NOT use for one project's monthly schedule update (use schedule-and-milestone-early-warning instead) or the paper for the launch readiness review (use prepare-decision-briefing-pack instead). Never chooses a launch date, moves a milestone or sends a message.",
+      "tasks": [
+        "Confirms the new launch date",
+        "Checks every milestone against it",
+        "Checks the order and the deadlines",
+        "Drafts the re-plan list and team request"
+      ],
+      "outputs": [
+        "Launch re-plan list",
+        "Request to team owners",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Launch change request",
+        "Product roadmap",
+        "Launch milestone tracker",
+        "Team replies to the new launch date",
+        "Launch timing rules",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/map-launch-conflicts-after-a-release-date-moves",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/map-launch-conflicts-after-a-release-date-moves/map-launch-conflicts-after-a-release-date-moves.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/map-launch-conflicts-after-a-release-date-moves/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/map-launch-conflicts-after-a-release-date-moves/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/map-launch-conflicts-after-a-release-date-moves/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/map-launch-conflicts-after-a-release-date-moves/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/map-launch-conflicts-after-a-release-date-moves/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/map-launch-conflicts-after-a-release-date-moves/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:34"
+    },
+    {
       "skill": "decision-commitment-register",
       "scenario_id": "ceo-commitments-and-operating-rhythm",
       "title": "Help me track CEO commitments and our operating rhythm",
@@ -3573,6 +4128,58 @@
         "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/trade-claim-pack/what-cowork-did.html",
         "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/trade-claim-pack/poster.png",
         "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/trade-claim-pack/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:37"
+    },
+    {
+      "skill": "screen-inbound-investment-opportunities",
+      "scenario_id": "screen-inbound-investment-opportunities-against-our-criteria",
+      "title": "Help me screen inbound investment opportunities against our criteria",
+      "prompt": "Help me screen inbound investment opportunities against our criteria",
+      "prompts": [
+        "Score these memoranda against our investment criteria",
+        "Screen this week's inbound deals",
+        "Check whether these opportunities fit our mandate",
+        "Build the screening pack and adviser questions"
+      ],
+      "industry": "Trading houses and conglomerates",
+      "function": "Finance (corporate investments)",
+      "persona": "Investment associate",
+      "summary": "Screens a batch of inbound investment opportunities against the approved criteria, exclusions and country ownership rules for an investment associate, and drafts the adviser and counsel questions.",
+      "description": "Help me screen inbound investment opportunities against our criteria: screens a batch of inbound information memoranda for an investment associate. Checks each opportunity against the approved investment criteria and exclusions and the country ownership rules, ties the earnings bridges, tests the attributable-profit pathway at approved exchange rates and the stake on offer, flags possible prior screens and conflicting decisions, and drafts adviser and counsel questions with proposed tracker rows. Also use when asked to \"score these memoranda against our investment criteria\", \"screen this week's inbound deals\", \"check whether these opportunities fit our mandate\" or \"build the screening pack and adviser questions\". Do NOT use for the first-look paper on a deal the investment director has already chosen (use draft-first-look-investment-committee-paper instead), a valuation or bid model, or legal clearance. Never ranks or picks a deal, suggests a price, records a decision or sends a question.",
+      "tasks": [
+        "Confirms the opportunities",
+        "Checks criteria and country rules",
+        "Reconciles financials and peers",
+        "Drafts questions and tracker rows"
+      ],
+      "outputs": [
+        "Screening workbook",
+        "Adviser and counsel questions",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Relecloud Testing Services information memorandum (made-up sample)",
+        "Adventure Works Education information memorandum (made-up sample)",
+        "Fabrikam Water Services information memorandum (made-up sample)",
+        "Target financials, FY2025 to FY2029 (made-up sample)",
+        "Investment criteria and exclusions, version 3 (made-up sample)",
+        "Country ownership rules register (made-up sample)",
+        "Deal log export (made-up sample)",
+        "Relecloud process letter (made-up sample)",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/screen-inbound-investment-opportunities",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/screen-inbound-investment-opportunities/screen-inbound-investment-opportunities.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/screen-inbound-investment-opportunities/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/screen-inbound-investment-opportunities/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/screen-inbound-investment-opportunities/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/screen-inbound-investment-opportunities/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/screen-inbound-investment-opportunities/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/screen-inbound-investment-opportunities/README.md"
       },
       "version": "1.1.0",
       "renamed_from": null,
