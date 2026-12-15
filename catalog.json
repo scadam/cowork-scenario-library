@@ -1,6 +1,6 @@
 {
   "schema": "cowork-scenario-library/1",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "library_version": "2",
   "base": "https://github.com/scadam/cowork-scenario-library",
   "pages": "https://scadam.github.io/cowork-scenario-library",
@@ -1415,6 +1415,57 @@
       "version": "1.1.0",
       "renamed_from": null,
       "movie_length": "1:37"
+    },
+    {
+      "skill": "draft-first-look-investment-committee-paper",
+      "scenario_id": "draft-a-first-look-investment-committee-paper",
+      "title": "Help me draft a first-look investment committee paper",
+      "prompt": "Help me draft a first-look investment committee paper",
+      "prompts": [
+        "Turn the approved scorecard into the first-look paper",
+        "Prepare the first look for the investment committee",
+        "Write up the selected deal for its first review"
+      ],
+      "industry": "Financial services",
+      "function": "Finance (investments)",
+      "persona": "Investment associate",
+      "summary": "Drafts the first-look investment committee paper on one requested opportunity for an investment associate, with every figure and fact checked against the approved pack and its originals.",
+      "description": "Help me draft a first-look investment committee paper: drafts the first-look paper on one opportunity the investment director has requested, for an investment associate. Reads the approved scorecard and financial snapshot, the source register, the information memorandum, the audited statements, the mandate and the paper template, ties the bridges and ratios, traces every figure to its original, cites a source on every paragraph and carries every open issue with its owner. Also use when asked to \"turn the approved scorecard into the first-look paper\", \"prepare the first look for the investment committee\" or \"write up the selected deal for its first review\". Do NOT use for screening or ranking opportunities, a valuation or bid model, or reviewing someone else's draft or a paper on another subject (use board-and-committee-papers instead). Never gives a view on value, records a decision or sends the paper.",
+      "tasks": [
+        "Confirms the deal and the pack",
+        "Checks the figures and sources",
+        "Drafts the first-look paper",
+        "Lists the open questions"
+      ],
+      "outputs": [
+        "First-look paper",
+        "What Cowork did"
+      ],
+      "inputs": [
+        "Fabrikam Packaging: information memorandum",
+        "Fabrikam Packaging: audited financial statements extract, FY2025",
+        "Fabrikam Packaging: mandate scorecard, version 2.0",
+        "Fabrikam Packaging: financial snapshot, version 2.0",
+        "Fabrikam Packaging: source register",
+        "Fabrikam Packaging: first-look request",
+        "First-look paper template, version 4.0",
+        "Fabrikam Packaging: counsel notes",
+        "Investment mandate, version 3.0",
+        "About these sample files"
+      ],
+      "urls": {
+        "folder": "https://github.com/scadam/cowork-scenario-library/tree/main/skills/draft-first-look-investment-committee-paper",
+        "download": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-first-look-investment-committee-paper/draft-first-look-investment-committee-paper.zip",
+        "samples": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-first-look-investment-committee-paper/sample-files.zip",
+        "example_output": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-first-look-investment-committee-paper/example-output.zip",
+        "movie": "https://scadam.github.io/cowork-scenario-library/skills/draft-first-look-investment-committee-paper/movie.html",
+        "what_cowork_did": "https://scadam.github.io/cowork-scenario-library/skills/draft-first-look-investment-committee-paper/what-cowork-did.html",
+        "poster": "https://github.com/scadam/cowork-scenario-library/raw/main/skills/draft-first-look-investment-committee-paper/poster.png",
+        "readme": "https://github.com/scadam/cowork-scenario-library/blob/main/skills/draft-first-look-investment-committee-paper/README.md"
+      },
+      "version": "1.1.0",
+      "renamed_from": null,
+      "movie_length": "1:32"
     },
     {
       "skill": "prepare-month-close-variance-packet",
