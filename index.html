@@ -48,7 +48,7 @@
       <a class="btn ghost" href="#how">How to use one</a>
     </div>
     </div>
-    <a class="home" href="https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/"><img src="assets/home.webp" width="1400" height="1416" alt="The same library on microsoft.com. It asks how people are using Copilot Cowork, and lists the scenarios by industry"></a>
+    <a class="home" href="https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/"><picture><source media="(max-width: 860px)" srcset="assets/home-phone.webp" width="860" height="970"><img src="assets/home.webp" width="1400" height="1416" alt="The same library on microsoft.com. It asks how people are using Copilot Cowork, and lists the scenarios by industry"></picture></a>
   </div>
 </header>
 
@@ -62,11 +62,13 @@
         <div class="industries" id="industries" role="group" aria-label="Industry"></div>
         <div>
           <div class="find">
-            <input type="search" id="q" placeholder="Search, for example month end or tender" aria-label="Search the skills" autocomplete="off">
+            <input type="search" id="q" placeholder="Search, for example tender" aria-label="Search the skills" autocomplete="off">
+            <select id="industry" aria-label="Industry"></select>
             <select id="fn" aria-label="Business function"></select>
           </div>
           <p class="seen" id="seen" aria-live="polite"></p>
           <div class="skills" id="skills"></div>
+          <button class="btn solid more" id="more" type="button" hidden></button>
           <p class="none" id="none" hidden>No skill matches that. Please try another word or another industry.</p>
         </div>
       </div>
@@ -119,6 +121,7 @@
     <h2 id="player-title"></h2>
     <button class="btn small" id="player-close" type="button">Close</button>
   </header>
+  <p class="turn">Turn your phone sideways for a larger picture.</p>
   <iframe id="player-frame" title="Movie" allow="autoplay; fullscreen"></iframe>
   <footer>
     <a id="player-skill" href="#" download>Download the skill</a>
@@ -144,8 +147,10 @@ const MOVED = {"client-call-preparation-and-report":"client-call-preparation-and
   const list = $('#industries');
   const button = (id, name, n) => `<button type="button" data-industry="${esc(id)}" aria-pressed="${id === 'all'}">${esc(name)} <span>${n}</span></button>`;
   list.innerHTML = button('all', 'All industries', DATA.skills.length) + DATA.industries.map(i => button(i.id, i.n, i.c)).join('');
+  const pick = $('#industry');
+  pick.innerHTML = '<option value="all">All industries</option>' + DATA.industries.map(i => `<option value="${esc(i.id)}">${esc(i.n)} (${i.c})</option>`).join('');
   const fn = $('#fn');
-  fn.innerHTML = '<option value="all">All business functions</option>' + DATA.functions.map(f => `<option value="${esc(f.id)}">${esc(f.n)}</option>`).join('');
+  fn.innerHTML = '<option value="all">All functions</option>' + DATA.functions.map(f => `<option value="${esc(f.id)}">${esc(f.n)}</option>`).join('');
 
   // The skills
   const skills = $('#skills');
@@ -161,7 +166,7 @@ const MOVED = {"client-call-preparation-and-report":"client-call-preparation-and
   </div>
   <div class="links">
     <a class="btn solid" href="${d}${encodeURIComponent(s.z)}" download>Download the skill</a>
-    <a ${movie}>Movie</a>
+    <a class="watch" ${movie}>Watch the movie</a>
     <a href="${d}sample-files.zip" download>Sample files</a>
     <a href="${d}what-cowork-did.html">What Cowork did</a>
     <a href="${DATA.repo}/tree/main/skills/${encodeURIComponent(s.k)}">Details</a>
@@ -171,25 +176,43 @@ const MOVED = {"client-call-preparation-and-report":"client-call-preparation-and
   const cards = Array.from(skills.children);
   const words = DATA.skills.map(s => [s.t, s.p, s.f, s.s, s.q, s.o.join(' '), industry[s.i].n, s.k.replace(/-/g, ' ')].join(' ').toLowerCase());
 
-  function apply() {
+  // On a phone the list grows ten at a time, because all of it is more than eighty screens long.
+  const phone = matchMedia('(max-width: 860px)'), more = $('#more'), STEP = 10;
+  let most = STEP;
+
+  function apply(from = 0) {
+    if (!from) most = STEP;
+    const limit = phone.matches ? most : Infinity;
     const asked = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     let n = 0;
     DATA.skills.forEach((s, i) => {
       const ok = (state.industry === 'all' || s.i === state.industry) && (state.fn === 'all' || s.g === state.fn) && asked.every(w => words[i].includes(w));
-      cards[i].hidden = !ok;
       if (ok) n++;
+      cards[i].hidden = !ok || n > limit;
     });
+    more.hidden = n <= limit;
+    more.textContent = `Show ${Math.min(STEP, n - limit)} more`;
     const see = state.industry === 'all' ? '' : ' ' + esc(industry[state.industry].see || '');
     $('#seen').innerHTML = `<b>${n === DATA.skills.length ? n : `${n} of ${DATA.skills.length}`} skills.</b>${see}`;
     $('#none').hidden = n > 0;
   }
+  function choose(id) {
+    state.industry = pick.value = id;
+    list.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.industry === id)));
+    apply();
+  }
   list.addEventListener('click', e => {
     const b = e.target.closest('button');
-    if (!b) return;
-    state.industry = b.dataset.industry;
-    list.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-    apply();
+    if (b) choose(b.dataset.industry);
   });
+  pick.addEventListener('change', () => choose(pick.value));
+  more.addEventListener('click', () => {
+    const shown = cards.filter(c => !c.hidden).length;
+    most += STEP;
+    apply(most);
+    cards.filter(c => !c.hidden)[shown].querySelector('h3 a').focus({preventScroll: true});
+  });
+  phone.addEventListener('change', () => apply(most));
   fn.addEventListener('change', () => { state.fn = fn.value; apply(); });
   $('#q').addEventListener('input', e => { state.q = e.target.value; apply(); });
   apply();
